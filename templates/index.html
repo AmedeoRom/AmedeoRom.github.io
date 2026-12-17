@@ -1,0 +1,50 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}{{ site.name }} · Very massive stars and black holes{% endblock %}
+{% block main %}
+<section><div class="wrap hero">
+  <div>
+    <h1>{{ site.name }}</h1>
+    <p class="lead">{{ site.intro }}</p>
+    <ul class="positions">{% for p in site.positions %}<li>{{ p.role }}, {{ p.place }}</li>{% endfor %}</ul>
+    <div class="actions">
+      <a class="btn primary" href="publications.html">Publications</a>
+      <a class="btn" href="mailto:{{ site.email }}">Email me</a>
+      <a class="btn" href="https://github.com/{{ site.links.github }}">GitHub</a>
+    </div>
+  </div>
+  <div class="photo">
+    {% if portrait %}<img class="portrait" src="images/{{ portrait }}" alt="Portrait of {{ site.name }}">
+    {% else %}<div class="portrait placeholder">Portrait coming soon</div>{% endif %}
+  </div>
+</div></section>
+
+<section class="band" id="updates"><div class="wrap narrow">
+  <h2>Updates</h2>
+  {% if updates %}
+  <ul class="rows">{% for u in updates[:3] %}{{ m.update(u) }}{% endfor %}</ul>
+  <a href="updates.html">All updates</a>
+  {% else %}<p>No news yet. Check back soon.</p>{% endif %}
+</div></section>
+
+<section><div class="wrap narrow">
+  <h2>Recent first-author papers</h2>
+  <ul class="rows">{% for p in groups.first[:3] %}{{ m.paper(p) }}{% endfor %}</ul>
+  <a href="publications.html">All publications</a>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Collaborations</h2>
+  <div class="grid">
+  {% for c in research.collaborations %}<div>
+    <h3><a href="{{ c.url }}">{{ c.title }}</a></h3>
+    {{ m.picture(c) }}
+    <p>{{ c.text }}</p>
+  </div>{% endfor %}
+  </div>
+</div></section>
+
+<section><div class="wrap narrow">
+  <h2>Contact</h2>
+  <p>Write to me at <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Also ask me about my research on exoplanets.</p>
+</div></section>
+{% endblock %}
