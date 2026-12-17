@@ -1,15 +1,25 @@
-{% extends "base.html" %}{% import "macros.html" as m %}
+{% extends "base.html" %}
+{% import "macros.html" as m %}
 {% block title %}Research · {{ site.name }}{% endblock %}
 {% block main %}
 <div class="page"><div class="wrap narrow">
   <h1>Research</h1>
+  {% set d = research.diagram %}
+  <figure class="diagram">
+    <a href="{{ d.png }}"><img src="images/{{ d.image }}" alt="{{ d.alt }}" width="2000" height="1120"></a>
+    <figcaption>Tap the diagram to see it full size. Download it as
+      <a href="{{ d.png }}" download>PNG</a> or <a href="{{ d.pdf }}" download>PDF</a>.</figcaption>
+  </figure>
+  {% for heading, topics in [("Current research", research.current), ("Previous research", research.previous)] %}
+  <h2>{{ heading }}</h2>
   <ul class="rows">
-  {% for t in [research.featured] + research.topics %}<li>
+  {% for t in topics %}<li>
     <h3>{{ t.title }}</h3>
     {{ m.picture(t) }}
     <p>{{ t.text }}</p>
     <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
   </li>{% endfor %}
   </ul>
+  {% endfor %}
 </div></div>
 {% endblock %}

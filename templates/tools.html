@@ -11,7 +11,9 @@
     <button type="button" class="btn primary" id="run" data-src="{{ c.url }}" data-title="{{ c.title }}" hidden>Run it on this page</button>
     <a class="btn" href="{{ c.url }}">Open it full screen</a>
   </div>
-  <div id="embed" class="embed"></div>
+  <div id="embed" class="embed" hidden>
+    <button type="button" class="btn" id="close">Close the comparator</button>
+  </div>
 
   <h2 style="margin-top:64px">Software</h2>
   <div class="grid">

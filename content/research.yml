@@ -1,25 +1,49 @@
 # Each block is one research topic. Optional: add  image: filename.jpg  (put the file in
 # static/images/) and  alt: "what the picture shows".
-featured:
-  title: Stellar Winds Atlas
-  text: >-
-    Since January 2025, I have been leading a long-term research programme, the Stellar
-    Winds Atlas, to systematically map the evolution of massive stars and their final
-    fates. My research confronts the uncertainties in stellar wind modelling, which are a
-    dominant bottleneck in astrophysics. By exploring a wide range of wind prescriptions
-    within a common stellar evolution framework, the atlas aims to identify the
-    fundamental physics controlling the formation of Wolf-Rayet stars and black holes. I
-    have begun with a systematic analysis of mass-loss rate discrepancies (Paper I) and
-    their impact on black hole progenitors at solar metallicity (Paper II), and will
-    expand this framework to explore these critical pathways at lower metallicities.
-  links:
-    - label: "Paper I: mass-loss uncertainties"
-      url: https://arxiv.org/abs/2601.02263
-    - label: "Paper II: black hole formation"
-      url: https://arxiv.org/abs/2607.26147
-    - label: Try the mass-loss comparator
-      url: tools.html#comparator
-topics:
+# Shown at the top of the Research page
+diagram:
+  image: stellar-evolution.jpg
+  png: images/stellar-evolution.png
+  pdf: stellar-evolution.pdf
+  alt: >-
+    Evolution of single stars by initial mass in solar masses. From 0.08 to 0.25: white
+    dwarf. From 0.25 to 8: red giant, planetary nebula, white dwarf. From 8 to 20: cool
+    supergiant, supernova, neutron star. From 20 to 60: cool supergiant, then supernova or
+    Wolf-Rayet star, ending as a black hole. Above 60: Wolf-Rayet star, then black hole.
+    Supermassive stars: black hole directly.
+current:
+  - title: Stellar Winds Atlas
+    text: >-
+      Since January 2025, I have been leading a long-term research programme, the Stellar
+      Winds Atlas, to systematically map the evolution of massive stars and their final
+      fates. My research confronts the uncertainties in stellar wind modelling, which are a
+      dominant bottleneck in astrophysics. By exploring a wide range of wind prescriptions
+      within a common stellar evolution framework, the atlas aims to identify the
+      fundamental physics controlling the formation of Wolf-Rayet stars and black holes. I
+      have begun with a systematic analysis of mass-loss rate discrepancies (Paper I) and
+      their impact on black hole progenitors at solar metallicity (Paper II), and will
+      expand this framework to explore these critical pathways at lower metallicities.
+    links:
+      - label: "Paper I: mass-loss uncertainties"
+        url: https://arxiv.org/abs/2601.02263
+      - label: "Paper II: black hole formation"
+        url: https://arxiv.org/abs/2607.26147
+      - label: Try the mass-loss comparator
+        url: tools.html#comparator
+  - title: Gaia black holes
+    text: >-
+      Gaia has revealed a population of dormant black holes: black holes that emit no
+      X-rays and are betrayed by the motion of their low-mass companion stars. Its fourth
+      data release brought the sample to 26. With my collaborators, I use binary
+      population synthesis to study how these systems formed, and what they tell us about
+      natal kicks, mass transfer and metallicity. Our latest results suggest that a
+      significant fraction of Galactic black holes receive a non-negligible kick at birth.
+    links:
+      - label: Black hole natal kicks with Gaia DR4 (2026)
+        url: https://arxiv.org/abs/2612.19351
+      - label: Formation of the Gaia black holes (2026)
+        url: https://doi.org/10.1051/0004-6361/202660419
+previous:
   - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
     text: >-
       To form black hole binaries that can quickly merge and emit detectable
