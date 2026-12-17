@@ -13,7 +13,8 @@ positions:
     place: University of Heidelberg
 links:
   github: AmedeoRom
-  orcid: ""        # paste your ORCID iD here, for example 0000-0000-0000-0000
-  ads_library: https://ui.adsabs.harvard.edu/user/libraries/ScL1d2T2Q4Gto8tGuAvb2Q
+  orcid: "0000-0001-9583-4339"        # paste your ORCID iD here, for example 0000-0000-0000-0000
+  ads_library: https://scixplorer.org/user/libraries/ScL1d2T2Q4Gto8tGuAvb2Q
+  ads_submitted: https://scixplorer.org/user/libraries/fjzZrsUwTyyZkEm1A7yi9Q
 # Papers that ADS first lists on or after this date are announced on the Updates page.
 announce_papers_since: "2026-12-01"
