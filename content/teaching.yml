@@ -1,0 +1,40 @@
+teaching:
+  - title: MESA summer workshop
+    subtitle: Main organiser · University of Heidelberg · 2026
+    text: >-
+      Developed laboratories and lectures on stellar isochrone generation, internal mixing
+      and binary evolution simulations with the MESA code.
+  - title: Guest lectures
+    subtitle: University of California, San Diego · 2025
+    text: >-
+      Laboratories and lectures on massive star evolution, stellar winds and the use of MESA.
+  - title: Orbyts Fellow
+    subtitle: Bringing research to high schools · 2024
+    text: >-
+      Orbyts partners scientists with schools so that students can take part in real
+      research. I led five months of experiments with 12 high school students from groups
+      underrepresented in STEM, working remotely with the Liceo Scientifico Galileo Ferraris
+      in Turin on stellar physics, population synthesis and exoplanets in the Milky Way.
+    url: https://www.orbyts.org/
+    link_label: Orbyts website
+  - title: MESA summer school
+    subtitle: Teaching assistant · Budapest · August 2023
+    text: >-
+      Prepared a laboratory where students simulated massive binaries from birth, through
+      mass transfer, to the core collapse of the primary star into a neutron star. They then
+      recalculated the binary parameters after the Blaauw kick, evolved the binary until a
+      common envelope event, and calculated its outcome.
+    url: https://docs.mesastar.org/
+    link_label: MESA documentation
+mentoring:
+  intro: >-
+    In 2025 and 2026 I mentored 10 undergraduate and 2 high-school students at UC San Diego.
+    I was the main mentor of:
+  students:
+    - name: Laya Binu
+      honours: UCSD URS Fellow and NSF-CIERA REU Fellow
+      work: "First author of “The Structured Uncertainty of Massive Stars: Population-Level Differences in Rapid Population Synthesis”."
+    - name: Feranmi Falodun
+      honours: CalBridge Fellow
+    - name: Khushi Karthikeyan
+      honours: Finalist, 2026 Regeneron Science Talent Search

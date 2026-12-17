@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Outreach · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Outreach</h1>
+  {% for key, label in [('outreach','Projects and writing'),('events','Public events')] %}
+  <h2 style="margin-top:48px">{{ label }}</h2>
+  <ul class="rows">
+  {% for o in outreach[key] %}<li>
+    <h3>{{ o.title }}</h3>
+    {% if o.subtitle %}<p class="meta">{{ o.subtitle }}</p>{% endif %}
+    {{ m.picture(o) }}
+    <p>{{ o.text }}</p>
+    {% if o.url %}<p><a href="{{ o.url }}">{{ o.link_label }}</a></p>{% endif %}
+  </li>{% endfor %}
+  </ul>
+  {% endfor %}
+  <p>My outreach talks are listed under <a href="talks.html">Talks &amp; posters</a>.</p>
+</div></div>
+{% endblock %}

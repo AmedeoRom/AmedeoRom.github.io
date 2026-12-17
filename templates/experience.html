@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Experience and CV · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Experience and CV</h1>
+  {% if cv %}<p><a class="btn primary" href="cv.pdf">Open my CV (PDF)</a></p>{% endif %}
+  <h2 style="margin-top:48px">Timeline</h2>
+  <p>Newest first. Entries side by side happened at the same time. Point at, tap or tab to one for details.</p>
+  <p class="legend"><span class="key education"></span> Education <span class="key research"></span> Research</p>
+  <div class="timeline" style="grid-template-columns:minmax(0,1fr) 32px repeat({{ line.side }},minmax(0,1fr));grid-template-rows:repeat({{ line.rows }},minmax(20px,auto))">
+    <div class="spine" aria-hidden="true" style="grid-row:1/-1"></div>
+    {% for n in line.nodes %}
+    <div class="node {{ n.kind }} {{ 'main' if n.lane == 0 else 'side' }}" style="grid-column:{{ n.column }};grid-row:{{ n.top }}/{{ n.bottom }}">
+      <button type="button" aria-describedby="pop-{{ loop.index }}">
+        <span class="when">{{ n.from_ }} – {{ n.to }}</span>
+        <span class="what">{{ n.title }}</span>
+        <span class="where">{{ n.place }}</span>
+      </button>
+      <div class="pop" role="tooltip" id="pop-{{ loop.index }}"><div>
+        <strong>{{ n.title }}</strong>
+        <span class="meta">{{ n.place }}<br>{{ n.from_ }} – {{ n.to }}</span>
+        <span>{{ n.text }}</span>
+      </div></div>
+    </div>
+    {% endfor %}
+  </div>
+</div></div>
+<script src="timeline.js"></script>
+{% endblock %}

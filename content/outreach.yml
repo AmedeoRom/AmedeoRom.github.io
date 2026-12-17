@@ -1,0 +1,28 @@
+# Optional for each block: image, alt, url, link_label
+outreach:
+- title: Life Beyond Us
+  text: An anthology of science fiction about the existence of extraterrestrial life. I had
+    the privilege of collaborating with brilliant authors and researchers to bring these tales
+    to life and to write essays explaining the science behind each story. One of the most
+    fun things I have been involved in recently.
+  url: https://europeanastrobiology.eu/life-beyond-us/
+  link_label: Book website
+  subtitle: Co-author · 2023
+- title: Polish Academy of Sciences
+  text: I have written for the scientific magazine of the Polish Academy of Sciences, to convey
+    the significance of gravitational wave astronomy to the wider public and to bridge the
+    gap between intricate scientific concepts and a general audience.
+  url: https://www.czasopisma.pan.pl/academiaPAS/144470
+  link_label: Magazine
+  subtitle: ACADEMIA magazine · 2022
+- title: NEOS Magazine
+  subtitle: Outreach author · 2020–2023
+  text: Outreach author for an international Think Magazine run in partnership with several
+    institutions and newspapers, such as the European Parliament Information Office in Milan.
+events:
+- title: Girls' Day
+  subtitle: Heidelberg, Germany · 2026
+  text: Stellar evolution workshops.
+- title: Science Picnic
+  subtitle: Warsaw, Poland · 2024
+  text: Shows and workshops to promote science.

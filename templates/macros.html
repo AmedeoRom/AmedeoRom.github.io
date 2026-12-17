@@ -1,0 +1,24 @@
+{% macro paper(p) -%}
+<li>
+  <p class="title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  <p class="meta">{{ p.authors | me }}<br>{% if p.venue %}{{ p.venue }}, {% endif %}{{ p.year }}</p>
+</li>
+{%- endmacro %}
+
+{% macro update(u) -%}
+<li>
+  <p class="meta"><time datetime="{{ u.date }}">{{ u.date | nice }}</time></p>
+  <p class="title">{% if u.link %}<a href="{{ u.link }}">{{ u.title }}</a>{% else %}{{ u.title }}{% endif %}</p>
+  {% if u.html %}{{ u.html | safe }}{% endif %}
+</li>
+{%- endmacro %}
+
+{% macro picture(item) -%}
+{% if item.image %}<figure><img src="images/{{ item.image }}" alt="{{ item.alt }}" loading="lazy"></figure>{% endif %}
+{%- endmacro %}
+
+{% macro dated(rows) -%}
+<ul class="rows">
+{% for r in rows %}<li class="year-row"><span class="meta">{{ r.year }}</span><span>{{ r.what }}{% if r.invited %} <span class="tag">Invited</span>{% endif %}</span></li>
+{% endfor %}</ul>
+{%- endmacro %}

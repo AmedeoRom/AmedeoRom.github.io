@@ -1,0 +1,37 @@
+# Add new entries at the top of a list. The counts on the site update by themselves.
+talks:
+  - {year: 2026, what: "Università degli Studi di Milano-Bicocca, Milan, Italy", invited: true}
+  - {year: 2026, what: "Many faces of stellar-mass black holes, Kathmandu, Nepal"}
+  - {year: 2026, what: "BLOeM Meeting, Heidelberg, Germany"}
+  - {year: 2026, what: "Steward Observatory, Tucson, USA", invited: true}
+  - {year: 2026, what: "SESTAS Meeting, Max Planck Institute for Astrophysics, Garching bei München, Germany"}
+  - {year: 2025, what: "Gran Sasso Science Institute, Italy", invited: true}
+  - {year: 2025, what: "HEAD Frontier Seminar, IAU"}
+  - {year: 2025, what: "GR/Amaldi, Glasgow, UK"}
+  - {year: 2025, what: "GravNu: Gravitational Waves Meet Nuclear Astrophysics Workshop, Fullerton, USA"}
+  - {year: 2025, what: "Munichfest: 40 years of research on hot luminous stars, Fuencaliente, La Palma, Spain"}
+  - {year: 2025, what: "NCfA Symposium on multimessenger astronomy, University of Nevada, Las Vegas", invited: true}
+  - {year: 2025, what: "AAS Meeting 245, National Harbor, USA"}
+  - {year: 2024, what: "STRAND, University of California San Diego, USA", invited: true}
+  - {year: 2024, what: "MODEST23: Exploring Dense Stellar Systems Across Cosmic Time, CAMK, Warsaw, Poland"}
+  - {year: 2024, what: "41st Liège International Astrophysical Colloquium (LIAC41): The eventful life of massive star multiples, Liège, Belgium"}
+  - {year: 2024, what: "Workshop on stable mass transfer in binaries: from onset to remnants, CCA, Flatiron Institute"}
+  - {year: 2024, what: "Institute of Physics of the Czech Academy of Sciences, Prague, Czechia", invited: true}
+  - {year: 2023, what: "Galaxy evolution meeting, ESO Garching, Germany"}
+  - {year: 2023, what: "ESO discussions, ESO Garching, Germany"}
+  - {year: 2023, what: "3,2,1: Massive Triples, Binaries and Mergers, Leuven, Belgium"}
+  - {year: 2023, what: "European Astronomical Society (EAS) meeting, Krakow, Poland"}
+  - {year: 2023, what: "SESTAS Meeting, Max Planck Institute for Astrophysics (MPA), Garching, Germany"}
+  - {year: 2023, what: "University of Liège, Belgium", invited: true}
+  - {year: 2022, what: "University of New South Wales, Canberra, Australia", invited: true}
+moderating:
+  - {year: 2026, what: "\"Critically rotating stars: what do we know?\" roundtable, 42nd Liège International Astrophysical Colloquium (LIAC42), Liège, Belgium"}
+outreach_talks:
+  - {year: 2023, what: "Career paths in astronomy and mental health in academia, University of Liège, Belgium"}
+  - {year: 2022, what: "Gravitational wave astronomy, Italian Embassy in Warsaw, Poland"}
+posters:
+  - {year: 2026, what: "42nd Liège International Astrophysical Colloquium (LIAC42): The eventful life of massive star multiples, Liège, Belgium"}
+  - {year: 2023, what: "Two in a Million conference, ESO Garching, Germany"}
+  - {year: 2022, what: "Gravitational Wave Physics and Astronomy Workshop (GWPAW), Melbourne, Australia"}
+  - {year: 2022, what: "EAS meeting, Valencia, Spain"}
+  - {year: 2021, what: "EAS meeting, online"}

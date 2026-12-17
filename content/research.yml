@@ -1,0 +1,112 @@
+# Each block is one research topic. Optional: add  image: filename.jpg  (put the file in
+# static/images/) and  alt: "what the picture shows".
+featured:
+  title: Stellar Winds Atlas
+  text: >-
+    Since January 2025, I have been leading a long-term research programme, the Stellar
+    Winds Atlas, to systematically map the evolution of massive stars and their final
+    fates. My research confronts the uncertainties in stellar wind modelling, which are a
+    dominant bottleneck in astrophysics. By exploring a wide range of wind prescriptions
+    within a common stellar evolution framework, the atlas aims to identify the
+    fundamental physics controlling the formation of Wolf-Rayet stars and black holes. I
+    have begun with a systematic analysis of mass-loss rate discrepancies (Paper I) and
+    their impact on black hole progenitors at solar metallicity (Paper II), and will
+    expand this framework to explore these critical pathways at lower metallicities.
+  links:
+    - label: "Paper I: mass-loss uncertainties"
+      url: https://arxiv.org/abs/2601.02263
+    - label: "Paper II: black hole formation"
+      url: https://arxiv.org/abs/2607.26147
+topics:
+  - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
+    text: >-
+      To form black hole binaries that can quickly merge and emit detectable
+      gravitational waves, isolated massive binaries might need mass transfer events to
+      alter their orbital architecture. If these events lead the binary to merge before
+      forming a black hole binary, and the accretor is a neutron star or a black hole,
+      they could form hypothetical Thorne-Żytkow objects. I studied how the expansion of
+      donor stars, and therefore the evolution of their structure, affects both the
+      formation rates of gravitational wave sources and the birth of hybrid stars.
+    links:
+      - label: The role of stellar expansion (2023)
+        url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..706R/abstract
+      - label: Convective envelopes in massive stars (2025)
+        url: https://ui.adsabs.harvard.edu/abs/2024arXiv241017315R/abstract
+  - title: New evolutionary models for black hole progenitors
+    text: >-
+      One of the great sources of uncertainty in our understanding of black hole
+      formation is how their progenitors evolve. Very massive stars have extreme
+      luminosities and very peculiar internal structures, which greatly alter their
+      wind-driven mass loss. This may affect not only the final mass of black holes, but
+      also the supernova properties just before their formation, and in turn the dynamics
+      of binary or higher-order systems. In this series of papers, we improve the wind and
+      internal mixing prescriptions and study how they affect the evolution of massive
+      stars and our estimates of the gravitational wave source population.
+    links:
+      - label: "First paper: black hole formation (2024)"
+        url: https://ui.adsabs.harvard.edu/abs/2024ApJ...964L..23R/abstract
+      - label: "Second paper: H-rich Wolf-Rayet formation (2025)"
+        url: https://ui.adsabs.harvard.edu/abs/2024arXiv240714165G/abstract
+  - title: Degeneracy of theoretical models for massive binaries
+    text: >-
+      Evolutionary models do not always agree with each other. Whether from different
+      implementations of the same theory or from completely different prescriptions, the
+      differences become increasingly striking for massive stars in binaries. Using
+      Melnick 34, one of the most massive binaries ever observed, as a reference, we show
+      how models can predict very different outcomes for its evolution.
+    links:
+      - label: The paper
+        url: https://ui.adsabs.harvard.edu/abs/2022ApJ...925...69B/abstract
+  - title: "HR 6819: the black hole impostor"
+    text: >-
+      This was my first research as lead author. Rivinius et al. (2020) showed that the
+      HR 6819 system might contain the black hole closest to Earth known at that time.
+      When the news came out, we used our population synthesis tools to analyse whether a
+      system with a black hole in that orbital configuration could exist in the first
+      place. The extremely low formation probability we estimated, in both isolated
+      systems and globular clusters, supported later observations by other astronomers
+      (Rivinius included) showing that no black hole is hiding in HR 6819.
+    links:
+      - label: The paper
+        url: https://ui.adsabs.harvard.edu/abs/2022A%26A...667A..55R/abstract
+collaborations:
+  - title: Einstein Telescope
+    text: >-
+      A third-generation gravitational wave observatory that will allow us "to explore
+      the Universe through gravitational waves along its cosmic history up to the
+      cosmological dark ages".
+    url: https://www.et-gw.eu/
+  - title: LIFE space mission
+    text: >-
+      Our goal is to deploy a space telescope that extracts biosignatures from the
+      emission spectra of exoplanets, to understand whether their atmospheres contain
+      elements that match the presence of biological activity.
+    url: https://life-space-mission.com/
+  - title: French Astrobiology Society
+    text: >-
+      My membership started during my Master's degree in Belgium, when I took part in an
+      astrobiology programme in Bordeaux and was then invited to join. I exchange ideas
+      with several colleagues on the formation of life in other planetary environments
+      and its potential signatures.
+    url: https://www.exobiologie.fr/
+software:
+  - title: StarEstate
+    tagline: A galactic population synthesis code
+    text: >-
+      Sometimes creating your own population synthesis code from detailed MESA stellar
+      evolution simulations is easier than updating old codes or learning new ones, which
+      still cannot create a reliable Milky Way population. I therefore developed an open
+      source code that builds entire galactic (spiral or elliptical) populations from MESA
+      simulations. For now it works only for isolated stars, but the step from isolated to
+      binary grids is relatively simple. It was also extremely useful in Stellar Winds
+      Atlas Paper II, to test wind assumptions against Milky Way observations.
+    url: https://github.com/AmedeoRom/StarEstate
+  - title: PlanetEstate
+    tagline: A population synthesis code for habitable exoplanets
+    text: >-
+      My PhD was not about exoplanets, but over four years of private time I built a
+      population synthesis code for habitable exoplanets. It combines StarEstate with the
+      NASA catalogue of observed exoplanets to define planet types (rocky, gas, water
+      world and so on), judge habitability from the presence of liquid water, and
+      extrapolate their number across the whole Milky Way. It is still under development,
+      but the first results are already here.

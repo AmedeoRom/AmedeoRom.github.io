@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Teaching and students · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Teaching and students</h1>
+  <h2 style="margin-top:48px">Students</h2>
+  <p>{{ teaching.mentoring.intro }}</p>
+  <ul class="rows">
+  {% for s in teaching.mentoring.students %}<li>
+    <h3>{{ s.name }}</h3>
+    <p class="meta">{{ s.honours }}</p>
+    {% if s.work %}<p>{{ s.work }}</p>{% endif %}
+  </li>{% endfor %}
+  </ul>
+  <h2 style="margin-top:48px">Teaching</h2>
+  <ul class="rows">
+  {% for o in teaching.teaching %}<li>
+    <h3>{{ o.title }}</h3>
+    <p class="meta">{{ o.subtitle }}</p>
+    {{ m.picture(o) }}
+    <p>{{ o.text }}</p>
+    {% if o.url %}<p><a href="{{ o.url }}">{{ o.link_label }}</a></p>{% endif %}
+  </li>{% endfor %}
+  </ul>
+</div></div>
+{% endblock %}

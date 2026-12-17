@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Publications · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Publications</h1>
+  <p><a href="{{ site.links.ads_library }}">The list is also on ADS</a></p>
+  {% for key, label in [('first','First author'),('second','Second author'),('other','Co-author'),('misc','Miscellaneous co-authorships')] %}
+  {% if groups[key] %}
+  <h2 style="margin-top:48px">{{ label }} ({{ groups[key] | length }})</h2>
+  <ul class="rows">{% for p in groups[key] %}{{ m.paper(p) }}{% endfor %}</ul>
+  {% endif %}{% endfor %}
+</div></div>
+{% endblock %}

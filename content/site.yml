@@ -1,0 +1,19 @@
+# Name, positions, links and the opening text.
+name: Amedeo Romagnolo
+url: https://amedeorom.github.io
+email: amedeo.romagnolo@uni-heidelberg.de
+headline: Very massive stars, from their lives to their collapse into black holes
+intro: >-
+  I study the physics and evolution of very massive stars, their populations both in
+  isolation and with stellar companions, and their collapse into black holes.
+positions:
+  - role: Postdoc Fellow
+    place: University of Padua
+  - role: Visitor Fellow
+    place: University of Heidelberg
+links:
+  github: AmedeoRom
+  orcid: ""        # paste your ORCID iD here, for example 0000-0000-0000-0000
+  ads_library: https://ui.adsabs.harvard.edu/user/libraries/ScL1d2T2Q4Gto8tGuAvb2Q
+# Papers that ADS first lists on or after this date are announced on the Updates page.
+announce_papers_since: "2026-12-01"

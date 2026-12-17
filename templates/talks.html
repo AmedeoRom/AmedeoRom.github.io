@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Talks and posters · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Talks and posters</h1>
+  {% for key, label in [('talks','Talks'),('moderating','Conference moderator'),('outreach_talks','Non-scientific talks'),('posters','First-author posters')] %}
+  <h2 style="margin-top:48px">{{ label }} ({{ talks[key] | length }})</h2>
+  {{ m.dated(talks[key]) }}
+  {% endfor %}
+</div></div>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Updates · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <p><a href="index.html#updates">Back to home</a></p>
+  <h1>Updates</h1>
+  {% if updates %}<ul class="rows">{% for u in updates %}{{ m.update(u) }}{% endfor %}</ul>
+  {% else %}<p>Nothing here yet. In the meantime, see my <a href="publications.html">publications</a>.</p>{% endif %}
+</div></div>
+{% endblock %}

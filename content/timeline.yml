@@ -1,0 +1,24 @@
+# The diagram on the Experience page. Dates are MM/YYYY. Entries that happen at the same
+# time are drawn side by side automatically. "kind" is education or research.
+- {start: "11/2025", end: "05/2027", kind: research, title: Research Fellow, place: "University of Padua, Italy",
+   text: "Leading a systematic investigation of the evolution of massive and very massive stars through detailed MESA and population synthesis simulations: testing advanced stellar wind prescriptions and mapping predictions for black hole progenitors across metallicities."}
+- {start: "11/2025", end: "05/2027", kind: research, title: Visitor Fellow, place: "Institute of Theoretical Astrophysics, Heidelberg, Germany",
+   text: "Held alongside the Padua fellowship. Co-organiser of the weekly group meetings and main organiser of the 2026 MESA summer workshop."}
+- {start: "09/2024", end: "10/2025", kind: research, title: Visitor Fellow, place: "University of California, San Diego, USA",
+   text: "Mentored undergraduate and high-school students, gave guest lectures on massive star evolution, and co-organised the weekly theory meetings and the international astronomer affinity group."}
+- {start: "10/2020", end: "09/2025", kind: education, title: PhD, place: "Nicolaus Copernicus Astronomical Centre, Warsaw, Poland",
+   text: "PhD at the Nicolaus Copernicus Astronomical Centre of the Polish Academy of Sciences. Advisors: K. Belczynski, J. Klencki and T. Bulik."}
+- {start: "05/2023", end: "10/2023", kind: research, title: Visitor PhD, place: "European Southern Observatory, Garching, Germany",
+   text: "Funded by an ESO Science Support Discretionary Fund grant, for a project on massive star evolution and the outcome of common envelope events."}
+- {start: "10/2019", end: "02/2020", kind: research, title: Research Assistant, place: "Max Planck Institute for Extraterrestrial Physics, Garching, Germany",
+   text: "With an Erasmus Traineeship grant, developed a virtual toolbox for the interferometric analysis of ESO VLTI GRAVITY observations, in the group of Reinhard Genzel. Fun experience. Awesome place."}
+- {start: "03/2019", end: "09/2019", kind: research, title: Graduate Intern, place: "Royal Observatory of Belgium",
+   text: "Worked on trajectory simulations of a CubeSat to study the atmosphere of Venus, and on the characterisation of MAJIS, a spectrometer of ESA's JUICE mission."}
+- {start: "01/2018", end: "06/2018", kind: research, title: Graduate Student, place: "Liège Space Center, Belgium",
+   text: "Thermal design of a student-led CubeSat mission to monitor solar activity."}
+- {start: "10/2017", end: "10/2019", kind: education, title: "Master's in Space Sciences", place: "University of Liège, Belgium",
+   text: "Master's degree in Space Sciences."}
+- {start: "09/2016", end: "12/2016", kind: research, title: Undergraduate Intern, place: "Regional Environmental Protection Agency, Aosta, Italy",
+   text: "Spectroscopic survey of regional stratospheric ozone abundances."}
+- {start: "10/2013", end: "10/2017", kind: education, title: "Bachelor's in Physics", place: "University of Torino, Italy",
+   text: "Bachelor's degree at the Department of Physics."}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %}</title>
+<meta name="description" content="{{ site.intro }}">
+<meta property="og:title" content="{{ site.name }}">
+<meta property="og:description" content="{{ site.intro }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="brand" href="index.html">{{ site.name }}</a>
+  <nav aria-label="Main"><ul>
+  {% for file, label in pages %}<li><a href="{{ file }}"{% if file == current %} aria-current="{{ 'true' if subpage else 'page' }}"{% endif %}>{{ label }}</a></li>
+  {% endfor %}</ul></nav>
+</div></header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer><div class="wrap">
+  <ul class="links">
+    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+    <li><a href="{{ site.links.ads_library }}">ADS</a></li>
+    <li><a href="https://github.com/{{ site.links.github }}">GitHub</a></li>
+    {% if site.links.orcid %}<li><a href="https://orcid.org/{{ site.links.orcid }}">ORCID</a></li>{% endif %}
+  </ul>
+</div></footer>
+</body>
+</html>
