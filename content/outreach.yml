@@ -1,6 +1,8 @@
 # Optional for each block: image, alt, url, link_label
 outreach:
 - title: Life Beyond Us
+  image: life-beyond-us.jpg
+  alt: Cover of the anthology Life Beyond Us
   text: An anthology of science fiction about the existence of extraterrestrial life. I had
     the privilege of collaborating with brilliant authors and researchers to bring these tales
     to life and to write essays explaining the science behind each story. One of the most
