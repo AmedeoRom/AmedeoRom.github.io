@@ -20,7 +20,8 @@ PAGES = [("index.html", "Home"), ("publications.html", "Publications"), ("talks.
 SUBPAGES = {"updates.html": "index.html"}
 JOURNALS = {"Astronomy and Astrophysics": "A&A", "Astronomy & Astrophysics": "A&A",
             "Monthly Notices of the Royal Astronomical Society": "MNRAS", "The Astrophysical Journal": "ApJ",
-            "The Astrophysical Journal Letters": "ApJL", "The Astrophysical Journal Supplement Series": "ApJS"}
+            "The Astrophysical Journal Letters": "ApJL", "The Open Journal of Astrophysics": "OJAp",
+            "The Astrophysical Journal Supplement Series": "ApJS"}
 
 
 def load(path):
@@ -76,8 +77,6 @@ def publications(manual, fetched, excluded, announce_since):
             continue
         authors = rec.get("author", [])
         position = next((n for n, a in enumerate(authors) if a.lower().startswith("romagnolo, a")), None)
-        if position is None:
-            continue
         paper = {"group": {0: "first", 1: "second"}.get(position, "other"), "authors": short_authors(authors),
                  "title": title, "venue": journal or "arXiv preprint", "year": int(rec["year"]),
                  "url": f"https://ui.adsabs.harvard.edu/abs/{quote(rec['bibcode'], safe='.')}/abstract",
