@@ -1,1 +1,470 @@
-[]
+[
+ {
+  "bibcode": "2026ApJ..1013..129S",
+  "title": "Massquerade: Impacts of Mass Ratio Reversals on Binary Black Hole Merger Rates and Mass Distributions",
+  "author": [
+   "Smith, Tyler B.",
+   "Broekgaarden, Floor",
+   "Levina, Sasha",
+   "Romagnolo, Amedeo",
+   "Komandur, Manasvini",
+   "Santiago, Melanie",
+   "Rocha, Kyle A."
+  ],
+  "pub": "The Astrophysical Journal",
+  "year": "2026",
+  "entdate": "2026-12-13T00:00:00Z",
+  "doi": [
+   "10.3847/1538-4357/aeb9d1",
+   "10.48550/arXiv.2605.21580"
+  ],
+  "identifier": [
+   "2026ApJ..1013..129S",
+   "10.48550/arXiv.2605.21580",
+   "10.3847/1538-4357/aeb9d1",
+   "arXiv:2605.21580",
+   "2026arXiv260521580S"
+  ]
+ },
+ {
+  "bibcode": "2026ApJ..1009..240L",
+  "title": "From Cosmological Simulations to Binary Black Hole Mergers: The Impact of Using Analytical Star Formation History Models on Gravitational-wave Source Populations",
+  "author": [
+   "Levina, Sasha",
+   "Broekgaarden, Floor",
+   "van Son, Lieke",
+   "Berti, Emanuele",
+   "Romagnolo, Amedeo",
+   "Pakmor, Ruediger",
+   "Lam, Ana"
+  ],
+  "pub": "The Astrophysical Journal",
+  "year": "2026",
+  "entdate": "2026-10-04T00:00:00Z",
+  "doi": [
+   "10.3847/1538-4357/ae9c2f",
+   "10.48550/arXiv.2601.20202"
+  ],
+  "identifier": [
+   "10.3847/1538-4357/ae9c2f",
+   "10.48550/arXiv.2601.20202",
+   "2026arXiv260120202L",
+   "arXiv:2601.20202",
+   "2026ApJ..1009..240L"
+  ]
+ },
+ {
+  "bibcode": "2026A&A...714A.466B",
+  "title": "Can current models predict the local black hole merger rate?",
+  "author": [
+   "Boco, Lumen",
+   "Bosi, Michele",
+   "Sgalletta, Cecilia",
+   "Romagnolo, Amedeo",
+   "Mapelli, Michela"
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2026",
+  "entdate": "2026-11-01T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202661221",
+   "10.48550/arXiv.2606.02725"
+  ],
+  "identifier": [
+   "10.1051/0004-6361/202661221",
+   "2026A&A...714A.466B",
+   "2026arXiv260602725B",
+   "arXiv:2606.02725",
+   "10.48550/arXiv.2606.02725"
+  ]
+ },
+ {
+  "bibcode": "2026A&A...713A..58M",
+  "title": "The role of accretion efficiency, natal kicks, and angular momentum transport in the formation of the Gaia black holes",
+  "author": [
+   "Mapelli, Michela",
+   "Sgalletta, Cecilia",
+   "Müller-Horn, Johanna",
+   "Iorio, Giuliano",
+   "Rinaldi, Stefano",
+   "Burt, Christian",
+   "Marín Pina, Daniel",
+   "Romagnolo, Amedeo"
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2026",
+  "entdate": "2026-09-06T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202660419",
+   "10.48550/arXiv.2604.12839"
+  ],
+  "identifier": [
+   "10.1051/0004-6361/202660419",
+   "2026A&A...713A..58M",
+   "arXiv:2604.12839",
+   "10.48550/arXiv.2604.12839",
+   "2026arXiv260412839M"
+  ]
+ },
+ {
+  "bibcode": "2025A&A...696A..72G",
+  "title": "Evolution of stars with 60 and 200 M<SUB>⊙</SUB>: predictions for WNh stars in the Milky Way",
+  "author": [
+   "Gormaz-Matamala, A. C.",
+   "Romagnolo, A.",
+   "Belczynski, K."
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2025",
+  "entdate": "2025-04-13T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202451565",
+   "10.48550/arXiv.2407.14165"
+  ],
+  "identifier": [
+   "2025A&A...696A..72G",
+   "10.48550/arXiv.2407.14165",
+   "arXiv:2407.14165",
+   "10.1051/0004-6361/202451565",
+   "2024arXiv240714165G"
+  ]
+ },
+ {
+  "bibcode": "2025A&A...693A.137R",
+  "title": "Development of convective envelopes in massive stars: Implications for gravitational wave sources",
+  "author": [
+   "Romagnolo, A.",
+   "Klencki, J.",
+   "Vigna-Gómez, A.",
+   "Belczynski, K."
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2025",
+  "entdate": "2025-01-19T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202452169",
+   "10.48550/arXiv.2410.17315"
+  ],
+  "identifier": [
+   "10.1051/0004-6361/202452169",
+   "2025A&A...693A.137R",
+   "10.48550/arXiv.2410.17315",
+   "arXiv:2410.17315",
+   "2024arXiv241017315R"
+  ]
+ },
+ {
+  "bibcode": "2024ApJ...964L..23R",
+  "title": "On the Maximum Black Hole Mass at Solar Metallicity",
+  "author": [
+   "Romagnolo, Amedeo",
+   "Gormaz-Matamala, Alex C.",
+   "Belczynski, Krzysztof"
+  ],
+  "pub": "The Astrophysical Journal Letters",
+  "year": "2024",
+  "entdate": "2024-03-31T00:00:00Z",
+  "doi": [
+   "10.3847/2041-8213/ad2fbe",
+   "10.48550/arXiv.2311.18841"
+  ],
+  "identifier": [
+   "arXiv:2311.18841",
+   "10.48550/arXiv.2311.18841",
+   "2024ApJ...964L..23R",
+   "10.3847/2041-8213/ad2fbe",
+   "2023arXiv231118841R"
+  ]
+ },
+ {
+  "bibcode": "2024A&A...692A.172C",
+  "title": "Large Interferometer For Exoplanets (LIFE): XIV. Finding terrestrial protoplanets in the galactic neighborhood",
+  "author": [
+   "Cesario, Lorenzo",
+   "Lichtenberg, Tim",
+   "Alei, Eleonora",
+   "Carrión-González, Óscar",
+   "Dannert, Felix A.",
+   "Defrère, Denis",
+   "Ertel, Steve",
+   "Fortier, Andrea",
+   "García Muñoz, A.",
+   "Glauser, Adrian M.",
+   "Hansen, Jonah T.",
+   "Helled, Ravit",
+   "Huber, Philipp A.",
+   "Ireland, Michael J.",
+   "Kammerer, Jens",
+   "Laugier, Romain",
+   "Lillo-Box, Jorge",
+   "Menti, Franziska",
+   "Meyer, Michael R.",
+   "Noack, Lena",
+   "Quanz, Sascha P.",
+   "Quirrenbach, Andreas",
+   "Rugheimer, Sarah",
+   "van der Tak, Floris",
+   "Wang, Haiyang S.",
+   "Anger, Marius",
+   "Balsalobre-Ruza, Olga",
+   "Bhattarai, Surendra",
+   "Braam, Marrick",
+   "Castro-González, Amadeo",
+   "Cockell, Charles S.",
+   "Constantinou, Tereza",
+   "Cugno, Gabriele",
+   "Davoult, Jeanne",
+   "Güdel, Manuel",
+   "Hernitschek, Nina",
+   "Hinkley, Sasha",
+   "Itoh, Satoshi",
+   "Janson, Markus",
+   "Johansen, Anders",
+   "Jones, Hugh R. A.",
+   "Kane, Stephen R.",
+   "van Kempen, Tim A.",
+   "Kislyakova, Kristina G.",
+   "Korth, Judith",
+   "Kovačević, Andjelka B.",
+   "Kraus, Stefan",
+   "Kuiper, Rolf",
+   "Mathew, Joice",
+   "Matsuo, Taro",
+   "Miguel, Yamila",
+   "Min, Michiel",
+   "Navarro, Ramon",
+   "Ramirez, Ramses M.",
+   "Rauer, Heike",
+   "Vow Ricketti, Berke",
+   "Romagnolo, Amedeo",
+   "Schlecker, Martin",
+   "Sneed, Evan L.",
+   "Squicciarini, Vito",
+   "Stassun, Keivan G.",
+   "Tamura, Motohide",
+   "Viudez-Moreiras, Daniel",
+   "Wordsworth, Robin D.",
+   "LIFE Collaboration"
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2024",
+  "entdate": "2024-12-15T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202450764",
+   "10.48550/arXiv.2410.13457"
+  ],
+  "identifier": [
+   "10.48550/arXiv.2410.13457",
+   "2024arXiv241013457C",
+   "arXiv:2410.13457",
+   "2024A&A...692A.172C",
+   "10.1051/0004-6361/202450764"
+  ]
+ },
+ {
+  "bibcode": "2023MNRAS.525..706R",
+  "title": "The role of stellar expansion on the formation of gravitational wave sources",
+  "author": [
+   "Romagnolo, A.",
+   "Belczynski, K.",
+   "Klencki, J.",
+   "Agrawal, P.",
+   "Shenar, T.",
+   "Szécsi, D."
+  ],
+  "pub": "Monthly Notices of the Royal Astronomical Society",
+  "year": "2023",
+  "entdate": "2023-08-20T00:00:00Z",
+  "doi": [
+   "10.1093/mnras/stad2366",
+   "10.48550/arXiv.2211.15800"
+  ],
+  "identifier": [
+   "2023MNRAS.525..706R",
+   "arXiv:2211.15800",
+   "2022arXiv221115800R",
+   "10.48550/arXiv.2211.15800",
+   "2023MNRAS.tmp.2301R",
+   "10.1093/mnras/stad2366"
+  ]
+ },
+ {
+  "bibcode": "2022ApJ...925...69B",
+  "title": "The Uncertain Future of Massive Binaries Obscures the Origin of LIGO/Virgo Sources",
+  "author": [
+   "Belczynski, K.",
+   "Romagnolo, A.",
+   "Olejak, A.",
+   "Klencki, J.",
+   "Chattopadhyay, D.",
+   "Stevenson, S.",
+   "Coleman Miller, M.",
+   "Lasota, J.-P.",
+   "Crowther, Paul A."
+  ],
+  "pub": "The Astrophysical Journal",
+  "year": "2022",
+  "entdate": "2022-01-30T00:00:00Z",
+  "doi": [
+   "10.3847/1538-4357/ac375a",
+   "10.48550/arXiv.2108.10885"
+  ],
+  "identifier": [
+   "10.48550/arXiv.2108.10885",
+   "10.3847/1538-4357/ac375a",
+   "2021arXiv210810885B",
+   "arXiv:2108.10885",
+   "2022ApJ...925...69B"
+  ]
+ },
+ {
+  "bibcode": "2022A&A...667A..55R",
+  "title": "Testing the presence of a dormant black hole inside HR 6819",
+  "author": [
+   "Romagnolo, A.",
+   "Olejak, A.",
+   "Hypki, A.",
+   "Wiktorowicz, G.",
+   "Belczynski, K."
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2022",
+  "entdate": "2022-11-13T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202141992",
+   "10.48550/arXiv.2107.08930"
+  ],
+  "identifier": [
+   "2021arXiv210708930R",
+   "10.1051/0004-6361/202141992",
+   "2022A&A...667A..55R",
+   "arXiv:2107.08930",
+   "10.48550/arXiv.2107.08930"
+  ]
+ },
+ {
+  "bibcode": "2022A&A...664A..21Q",
+  "title": "Large Interferometer For Exoplanets (LIFE). I. Improved exoplanet detection yield estimates for a large mid-infrared space-interferometer mission",
+  "author": [
+   "Quanz, S. P.",
+   "Ottiger, M.",
+   "Fontanet, E.",
+   "Kammerer, J.",
+   "Menti, F.",
+   "Dannert, F.",
+   "Gheorghe, A.",
+   "Absil, O.",
+   "Airapetian, V. S.",
+   "Alei, E.",
+   "Allart, R.",
+   "Angerhausen, D.",
+   "Blumenthal, S.",
+   "Buchhave, L. A.",
+   "Cabrera, J.",
+   "Carrión-González, Ó.",
+   "Chauvin, G.",
+   "Danchi, W. C.",
+   "Dandumont, C.",
+   "Defrére, D.",
+   "Dorn, C.",
+   "Ehrenreich, D.",
+   "Ertel, S.",
+   "Fridlund, M.",
+   "García Muñoz, A.",
+   "Gascón, C.",
+   "Girard, J. H.",
+   "Glauser, A.",
+   "Grenfell, J. L.",
+   "Guidi, G.",
+   "Hagelberg, J.",
+   "Helled, R.",
+   "Ireland, M. J.",
+   "Janson, M.",
+   "Kopparapu, R. K.",
+   "Korth, J.",
+   "Kozakis, T.",
+   "Kraus, S.",
+   "Léger, A.",
+   "Leedjärv, L.",
+   "Lichtenberg, T.",
+   "Lillo-Box, J.",
+   "Linz, H.",
+   "Liseau, R.",
+   "Loicq, J.",
+   "Mahendra, V.",
+   "Malbet, F.",
+   "Mathew, J.",
+   "Mennesson, B.",
+   "Meyer, M. R.",
+   "Mishra, L.",
+   "Molaverdikhani, K.",
+   "Noack, L.",
+   "Oza, A. V.",
+   "Pallé, E.",
+   "Parviainen, H.",
+   "Quirrenbach, A.",
+   "Rauer, H.",
+   "Ribas, I.",
+   "Rice, M.",
+   "Romagnolo, A.",
+   "Rugheimer, S.",
+   "Schwieterman, E. W.",
+   "Serabyn, E.",
+   "Sharma, S.",
+   "Stassun, K. G.",
+   "Szulágyi, J.",
+   "Wang, H. S.",
+   "Wunderlich, F.",
+   "Wyatt, M. C.",
+   "LIFE Collaboration"
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2022",
+  "entdate": "2022-08-21T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202140366",
+   "10.48550/arXiv.2101.07500"
+  ],
+  "identifier": [
+   "10.1051/0004-6361/202140366",
+   "arXiv:2101.07500",
+   "2021arXiv210107500L",
+   "10.48550/arXiv.2101.07500",
+   "2021arXiv210107500Q",
+   "2022A&A...664A..21Q"
+  ]
+ },
+ {
+  "bibcode": "2021A&A...651A..45A",
+  "title": "A near-infrared interferometric survey of debris-disk stars. VII. The hot-to-warm dust connection",
+  "author": [
+   "Absil, O.",
+   "Marion, L.",
+   "Ertel, S.",
+   "Defrère, D.",
+   "Kennedy, G. M.",
+   "Romagnolo, A.",
+   "Le Bouquin, J.-B.",
+   "Christiaens, V.",
+   "Milli, J.",
+   "Bonsor, A.",
+   "Olofsson, J.",
+   "Su, K. Y. L.",
+   "Augereau, J.-C."
+  ],
+  "pub": "Astronomy and Astrophysics",
+  "year": "2021",
+  "entdate": "2021-07-18T00:00:00Z",
+  "doi": [
+   "10.1051/0004-6361/202140561",
+   "10.48550/arXiv.2104.14216"
+  ],
+  "identifier": [
+   "10.48550/arXiv.2104.14216",
+   "2021arXiv210414216A",
+   "arXiv:2104.14216",
+   "2021A&A...651A..45A",
+   "10.1051/0004-6361/202140561"
+  ]
+ }
+]
