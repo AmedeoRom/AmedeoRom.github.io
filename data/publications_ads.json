@@ -1,5 +1,139 @@
 [
  {
+  "bibcode": "2026arXiv261219351M",
+  "title": "Exploring black hole natal kicks with Gaia DR4",
+  "author": [
+   "Mapelli, Michela",
+   "Marín Pina, Daniel",
+   "Rinaldi, Stefano",
+   "Sgalletta, Cecilia",
+   "da Silva Flügel, Lukas M.",
+   "Burt, Christian",
+   "Hegeler, Laura",
+   "Iorio, Giuliano",
+   "Romagnolo, Amedeo",
+   "de Sá, Lucas"
+  ],
+  "pub": "arXiv e-prints",
+  "year": "2026",
+  "entdate": "2026-12-15T00:00:00Z",
+  "doi": [
+   "10.48550/arXiv.2612.19351"
+  ],
+  "identifier": [
+   "arXiv:2612.19351",
+   "2026arXiv261219351M",
+   "10.48550/arXiv.2612.19351"
+  ]
+ },
+ {
+  "bibcode": "2026arXiv260813648B",
+  "title": "A binary black hole merger rate comparison within the same metallicity-star formation rate framework",
+  "author": [
+   "Boco, Lumen",
+   "Mapelli, Michela",
+   "Bosi, Michele",
+   "Sgalletta, Cecilia",
+   "Romagnolo, Amedeo"
+  ],
+  "pub": "arXiv e-prints",
+  "year": "2026",
+  "entdate": "2026-08-17T00:00:00Z",
+  "doi": [
+   "10.48550/arXiv.2608.13648"
+  ],
+  "identifier": [
+   "10.48550/arXiv.2608.13648",
+   "arXiv:2608.13648",
+   "2026arXiv260813648B"
+  ]
+ },
+ {
+  "bibcode": "2026arXiv260726147R",
+  "title": "The Stellar Winds Atlas II: Black Hole Formation at Solar Metallicity from Isolated Stars and Non-Interacting Binaries",
+  "author": [
+   "Romagnolo, Amedeo",
+   "Broekgaarden, Floor S.",
+   "Gormaz-Matamala, Alex C.",
+   "de Sá, Lucas M.",
+   "Pauli, Daniel",
+   "Gilkis, Avishai",
+   "Boco, Lumen",
+   "Mapelli, Michela",
+   "Antoniadis, Konstantinos",
+   "Binu, Laya"
+  ],
+  "pub": "arXiv e-prints",
+  "year": "2026",
+  "entdate": "2026-07-30T00:00:00Z",
+  "doi": [
+   "10.48550/arXiv.2607.26147"
+  ],
+  "identifier": [
+   "2026arXiv260726147R",
+   "10.48550/arXiv.2607.26147",
+   "arXiv:2607.26147"
+  ]
+ },
+ {
+  "bibcode": "2026arXiv260102263R",
+  "title": "The Stellar Winds Atlas I: Current uncertainties in mass-loss rates",
+  "author": [
+   "Romagnolo, Amedeo",
+   "Broekgaarden, Floor S.",
+   "Antoniadis, Konstantinos",
+   "Gormaz-Matamala, Alex C."
+  ],
+  "pub": "arXiv e-prints",
+  "year": "2026",
+  "entdate": "2026-01-06T00:00:00Z",
+  "doi": [
+   "10.48550/arXiv.2601.02263"
+  ],
+  "identifier": [
+   "arXiv:2601.02263",
+   "2026arXiv260102263R",
+   "10.48550/arXiv.2601.02263"
+  ]
+ },
+ {
+  "bibcode": "2026OJAp....973274B",
+  "title": "How Common Are Common Envelopes? Quantifying Their Role in Forming Gravitational-Wave Sources",
+  "author": [
+   "Broekgaarden, Floor",
+   "Lam, Ana",
+   "Levina, Sasha",
+   "Klencki, Jakub",
+   "Rocha, Kyle A.",
+   "van Son, Lieke",
+   "Grondin, Steffani M.",
+   "Gallegos-Garcia, Monica",
+   "Metzger, Brian D.",
+   "Ramirez-Ruiz, Enrico",
+   "Twum, Angela",
+   "Santiago, Melanie",
+   "Haynes, Julia",
+   "Smith, Tyler B.",
+   "Romagnolo, Amedeo",
+   "Berger, Edo",
+   "de Sá, Lucas M."
+  ],
+  "pub": "The Open Journal of Astrophysics",
+  "year": "2026",
+  "entdate": "2026-11-08T00:00:00Z",
+  "doi": [
+   "10.33232/001c.173274",
+   "10.48550/arXiv.2606.05322"
+  ],
+  "identifier": [
+   "2026arXiv260605322B",
+   "10.33232/001c.173274",
+   "arXiv:2606.05322",
+   "2026OJAp....973274B",
+   "10.48550/arXiv.2606.05322"
+  ]
+ },
+ {
   "bibcode": "2026ApJ..1013..129S",
   "title": "Massquerade: Impacts of Mass Ratio Reversals on Binary Black Hole Merger Rates and Mass Distributions",
   "author": [
@@ -107,6 +241,24 @@
   ]
  },
  {
+  "bibcode": "2025arXiv251120735R",
+  "title": "StarEstate: A Python Package for Galactic Population Synthesis",
+  "author": [
+   "Romagnolo, Amedeo"
+  ],
+  "pub": "arXiv e-prints",
+  "year": "2025",
+  "entdate": "2025-11-27T00:00:00Z",
+  "doi": [
+   "10.48550/arXiv.2511.20735"
+  ],
+  "identifier": [
+   "arXiv:2511.20735",
+   "10.48550/arXiv.2511.20735",
+   "2025arXiv251120735R"
+  ]
+ },
+ {
   "bibcode": "2025A&A...696A..72G",
   "title": "Evolution of stars with 60 and 200 M<SUB>⊙</SUB>: predictions for WNh stars in the Milky Way",
   "author": [
@@ -151,6 +303,172 @@
    "10.48550/arXiv.2410.17315",
    "arXiv:2410.17315",
    "2024arXiv241017315R"
+  ]
+ },
+ {
+  "bibcode": "2024SPIE13095E..1DG",
+  "title": "The Large Interferometer For Exoplanets (LIFE): a space mission for mid-infrared nulling interferometry",
+  "author": [
+   "Glauser, Adrian M.",
+   "Quanz, Sascha P.",
+   "Hansen, Jonah",
+   "Dannert, Felix",
+   "Ireland, Michael",
+   "Linz, Hendrik",
+   "Absil, Olivier",
+   "Alei, Eleonora",
+   "Angerhausen, Daniel",
+   "Birbacher, Thomas",
+   "Defrère, Denis",
+   "Fortier, Andrea",
+   "Huber, Philipp A.",
+   "Kammerer, Jens",
+   "Laugier, Romain",
+   "Lichtenberg, Tim",
+   "Noack, Lena",
+   "Ranganathan, Mohanakrishna",
+   "Rugheimer, Sarah",
+   "Airapetian, Vladimir",
+   "Alibert, Yann",
+   "Amado, Pedro J.",
+   "Anger, Marius",
+   "Anugu, Narsireddy",
+   "Aragon, Max",
+   "Armstrong, David J.",
+   "Balbi, Amedeo",
+   "Balsalobre-Ruza, Olga",
+   "Banik, Deepayan",
+   "Beck, Mathias",
+   "Bhattarai, Surendra",
+   "Biren, Jonas",
+   "Bottoni, Jacopo",
+   "Braam, Marrick",
+   "Brandeker, Alexis",
+   "Buchhave, Lars A.",
+   "Caballero, José A.",
+   "Cabrera, Juan",
+   "Carone, Ludmila",
+   "Carrión-González, Óscar",
+   "Castro-González, Amadeo",
+   "Chan, Kenny",
+   "Coelho, Ligia F.",
+   "Constantinou, Tereza",
+   "Cowan, Nicolas",
+   "Danchi, William",
+   "Dandumont, Colin",
+   "Davoult, Jeanne",
+   "Dawn, Arjun",
+   "de Vera, Jean-Pierre P.",
+   "de Visser, Pieter J.",
+   "Dorn, Caroline",
+   "Duque Lara, Juan A.",
+   "Elowitz, Mark",
+   "Ertel, Steve",
+   "Fang, Yuedong",
+   "Felix, Simon",
+   "Fortney, Jonathan",
+   "Fridlund, Malcolm",
+   "García Muñoz, Antonio",
+   "Gillmann, Cedric",
+   "Golabek, Gregor",
+   "Grenfell, John Lee",
+   "Guidi, Greta",
+   "Guilera, Octavio",
+   "Hagelberg, Janis",
+   "Hansen, Janina",
+   "Haqq-Misra, Jacob",
+   "Hara, Nathan",
+   "Helled, Ravit",
+   "Herbst, Konstantin",
+   "Hernitschek, Nina",
+   "Hinkley, Sasha",
+   "Ito, Takahiro",
+   "Itoh, Satoshi",
+   "Ivanovski, Stavro",
+   "Janson, Markus",
+   "Johansen, Anders",
+   "Jones, Hugh",
+   "Kane, Stephen",
+   "Kitzmann, Daniel",
+   "Kovacevic, Andjelka B.",
+   "Kraus, Stefan",
+   "Krause, Oliver",
+   "Kruijssen, J. M. Diederik",
+   "Kuiper, Rolf",
+   "Kuriakose, Alen",
+   "Labadie, Lucas",
+   "Lacour, Sylvestre",
+   "Lanza, Antonino F.",
+   "Leedjärv, Laurits",
+   "Lendl, Monika",
+   "Leung, Michaela",
+   "Lillo-Box, Jorge",
+   "Loicq, Jérôme",
+   "Luque, Rafael",
+   "Mahadevan, Suvrath",
+   "Majumdar, Liton",
+   "Malbet, Fabien",
+   "Mallia, Franco",
+   "Mathew, Joice",
+   "Matsuo, Taro",
+   "Matthews, Elisabeth",
+   "Meadows, Victoria",
+   "Mennesson, Bertrand",
+   "Meyer, Michael R.",
+   "Molaverdikhani, Karan",
+   "Mollière, Paul",
+   "Monnier, John",
+   "Navarro, Ramon",
+   "Nsamba, Benard",
+   "Oguri, Kenshiro",
+   "Oza, Apurva",
+   "Palle, Enric",
+   "Persson, Carina",
+   "Pitman, Joe",
+   "Plávalová, Eva",
+   "Pozuelos, Francisco J.",
+   "Quirrenbach, Andreas",
+   "Ramirez, Ramses",
+   "Reiners, Ansgar",
+   "Ribas, Ignasi",
+   "Rice, Malena",
+   "Ricketti, Berke Vow",
+   "Roelfsema, Peter",
+   "Romagnolo, Amedeo",
+   "Ronco, María. Paula",
+   "Schlecker, Martin",
+   "Schonhut-Stasik, Jessica",
+   "Schwieterman, Edward",
+   "Sefilian, Antranik A.",
+   "Serabyn, Eugene",
+   "Shahi, Chinmay",
+   "Sharma, Siddhant",
+   "Silva, Laura",
+   "Singh, Swapnil",
+   "Sneed, Evan L.",
+   "Spencer, Locke",
+   "Squicciarini, Vito",
+   "Staguhn, Johannes",
+   "Stapelfeldt, Karl",
+   "Stassun, Keivan",
+   "Tamura, Motohide",
+   "Taysum, Benjamin",
+   "van der Tak, Floris",
+   "van Kempen, Tim A.",
+   "Vasisht, Gautam",
+   "Wang, Haiyang S.",
+   "Wordsworth, Robin",
+   "Wyatt, Mark"
+  ],
+  "pub": "Optical and Infrared Interferometry and Imaging IX",
+  "year": "2024",
+  "entdate": "2024-10-13T00:00:00Z",
+  "doi": [
+   "10.1117/12.3019090"
+  ],
+  "identifier": [
+   "2024SPIE13095E..1DG",
+   "10.1117/12.3019090"
   ]
  },
  {
