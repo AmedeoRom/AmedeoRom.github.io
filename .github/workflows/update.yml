@@ -1,0 +1,39 @@
+name: Add an update from the form
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  add:
+    # Only the owner of the repository can publish this way.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[Update]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/new_update.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add updates
+          git commit -m "Add update from issue #$NUMBER"
+          git pull --rebase
+          git push
+          gh issue close "$NUMBER" --comment "Added. It will be on the website in a few minutes."
+        env:
+          NUMBER: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ github.token }}
+
+  publish:
+    needs: add
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

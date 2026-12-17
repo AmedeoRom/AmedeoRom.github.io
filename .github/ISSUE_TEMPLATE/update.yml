@@ -1,0 +1,19 @@
+name: New update for the website
+description: Publishes a short news item on the Updates page
+title: "[Update] "
+body:
+  - type: markdown
+    attributes:
+      value: Write the headline in the title above, after "[Update]".
+  - type: textarea
+    id: text
+    attributes:
+      label: Text
+      description: One or two sentences. This is public.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Optional
