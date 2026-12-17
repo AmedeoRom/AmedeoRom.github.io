@@ -17,6 +17,8 @@ featured:
       url: https://arxiv.org/abs/2601.02263
     - label: "Paper II: black hole formation"
       url: https://arxiv.org/abs/2607.26147
+    - label: Try the mass-loss comparator
+      url: tools.html#comparator
 topics:
   - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
     text: >-
@@ -76,6 +78,12 @@ collaborations:
       the Universe through gravitational waves along its cosmic history up to the
       cosmological dark ages".
     url: https://www.et-gw.eu/
+  - title: Binarity at LOw Metallicity (BLOeM)
+    text: >-
+      A European Southern Observatory (ESO) Very Large Telescope survey tracking about
+      1000 massive stars in the Small Magellanic Cloud (SMC), to map how binary and
+      multiplicity fractions, orbits and interactions behave at low metallicity.
+    url: https://arxiv.org/abs/2407.14593
   - title: LIFE space mission
     text: >-
       Our goal is to deploy a space telescope that extracts biosignatures from the
@@ -89,6 +97,18 @@ collaborations:
       with several colleagues on the formation of life in other planetary environments
       and its potential signatures.
     url: https://www.exobiologie.fr/
+# Shown at the top of the Coding & tools page
+comparator:
+  title: Stellar Winds Atlas mass-loss comparator
+  text: >-
+    Compare mass-loss recipes for massive stars side by side, as a function of effective
+    temperature, luminosity or metallicity, or across the Hertzsprung-Russell diagram.
+  example: >-
+    It starts with an example: a 40 solar mass star with the Krticka+ 2024, de Jager+ 1988
+    and Shenar+ 2019 recipes selected. Move the sliders under the plot, switch to the
+    Hertzsprung-Russell diagram, or pick other recipes from the categories on the left
+    (behind the menu button on narrow screens).
+  url: https://amedeorom.github.io/Stellar_Winds_Atlas/
 software:
   - title: StarEstate
     tagline: A galactic population synthesis code

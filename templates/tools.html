@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Coding and tools · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap">
+  <h1>Coding and tools</h1>
+  {% set c = research.comparator %}
+  <h2 id="comparator">{{ c.title }}</h2>
+  <p>{{ c.text }}</p>
+  <p>{{ c.example }}</p>
+  <div class="actions">
+    <button type="button" class="btn primary" id="run" data-src="{{ c.url }}" data-title="{{ c.title }}" hidden>Run it on this page</button>
+    <a class="btn" href="{{ c.url }}">Open it full screen</a>
+  </div>
+  <div id="embed" class="embed"></div>
+
+  <h2 style="margin-top:64px">Software</h2>
+  <div class="grid">
+  {% for s in research.software %}<div>
+    <h3>{{ s.title }}</h3>
+    <p class="meta">{{ s.tagline }}</p>
+    {{ m.picture(s) }}
+    <p>{{ s.text }}</p>
+    {% if s.url %}<a href="{{ s.url }}">{{ s.title }} on GitHub</a>{% endif %}
+  </div>{% endfor %}
+  </div>
+</div></div>
+<script src="embed.js"></script>
+{% endblock %}
