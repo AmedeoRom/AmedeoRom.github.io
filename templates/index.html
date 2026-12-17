@@ -10,7 +10,6 @@
       <a class="btn primary" href="publications.html">Publications</a>
       <a class="btn" href="mailto:{{ site.email }}">Email me</a>
       <a class="btn" href="https://github.com/{{ site.links.github }}">GitHub</a>
-      {% if cv %}<a class="btn" href="cv.pdf">CV (PDF)</a>{% endif %}
     </div>
   </div>
   <div class="photo">
@@ -33,24 +32,7 @@
   <a href="publications.html">All publications</a>
 </div></section>
 
-<section class="band" id="research"><div class="wrap narrow">
-  <h2>Research</h2>
-  {% set f = research.featured %}
-  <h3>{{ f.title }}</h3>
-  {{ m.picture(f) }}
-  <p>{{ f.text }}</p>
-  <ul class="links">{% for l in f.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
-  <ul class="rows" style="margin-top:32px">
-  {% for t in research.topics %}<li>
-    <h3>{{ t.title }}</h3>
-    {{ m.picture(t) }}
-    <p>{{ t.text }}</p>
-    <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
-  </li>{% endfor %}
-  </ul>
-</div></section>
-
-<section><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>Software</h2>
   <div class="grid">
   {% for s in research.software %}<div>
@@ -63,7 +45,7 @@
   </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section><div class="wrap">
   <h2>Collaborations</h2>
   <div class="grid">
   {% for c in research.collaborations %}<div>
@@ -74,7 +56,7 @@
   </div>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="band"><div class="wrap narrow">
   <h2>Contact</h2>
   <p>Write to me at <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Also ask me about my research on exoplanets.</p>
 </div></section>

@@ -92,6 +92,8 @@ collaborations:
 software:
   - title: StarEstate
     tagline: A galactic population synthesis code
+    image: StarEstate.png
+    alt: Illustration of a spiral galaxy made of individual stars
     text: >-
       Sometimes creating your own population synthesis code from detailed MESA stellar
       evolution simulations is easier than updating old codes or learning new ones, which
@@ -103,6 +105,8 @@ software:
     url: https://github.com/AmedeoRom/StarEstate
   - title: PlanetEstate
     tagline: A population synthesis code for habitable exoplanets
+    image: PlanetEstate.png
+    alt: Illustration of planets around a star, one of them inside the habitable zone
     text: >-
       My PhD was not about exoplanets, but over four years of private time I built a
       population synthesis code for habitable exoplanets. It combines StarEstate with the

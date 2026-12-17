@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block title %}Research · {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page"><div class="wrap narrow">
+  <h1>Research</h1>
+  <ul class="rows">
+  {% for t in [research.featured] + research.topics %}<li>
+    <h3>{{ t.title }}</h3>
+    {{ m.picture(t) }}
+    <p>{{ t.text }}</p>
+    <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
+  </li>{% endfor %}
+  </ul>
+</div></div>
+{% endblock %}

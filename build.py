@@ -14,8 +14,8 @@ from jinja2 import Environment, FileSystemLoader, ChainableUndefined
 from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
-PAGES = [("index.html", "Home"), ("publications.html", "Publications"), ("talks.html", "Talks & posters"),
-         ("teaching.html", "Teaching & students"), ("outreach.html", "Outreach"), ("experience.html", "Experience & CV")]
+PAGES = [("index.html", "Home"), ("research.html", "Research"), ("publications.html", "Publications"), ("talks.html", "Talks & posters"),
+         ("teaching.html", "Teaching & students"), ("outreach.html", "Outreach"), ("experience.html", "CV")]
 # Pages reached from another page instead of the menu: file -> menu entry to highlight
 SUBPAGES = {"updates.html": "index.html"}
 JOURNALS = {"Astronomy and Astrophysics": "A&A", "Astronomy & Astrophysics": "A&A",
