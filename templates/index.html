@@ -1,5 +1,24 @@
 {% extends "base.html" %}{% import "macros.html" as m %}
 {% block title %}{{ site.name }} · Very massive stars and black holes{% endblock %}
+{% block head %}
+<script>
+// Opening screen: once per visit, never with reduced motion. Added before the page paints.
+(function(){try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('intro')){document.documentElement.classList.add('intro')}}catch(e){}})();
+</script>
+{% endblock %}
+{% block overlay %}
+<div id="intro" aria-hidden="true">
+  <div class="intro-grid"></div><div class="intro-sweep"></div>
+  <div class="intro-box">
+    <ul class="intro-lines" data-lines='["Initialising profile ...","Affiliations: {{ site.positions|map(attribute="place")|join(" · ") }}","Loading publications and software ... OK","Ready"]'></ul>
+    <p class="intro-name">{{ site.name }}</p>
+    <div class="intro-rule"></div>
+    <p class="intro-tag">Very massive stars · black-hole formation · gravitational-wave astronomy</p>
+  </div>
+  <span class="intro-skip">Click or press any key to skip</span>
+</div>
+<script src="intro.js" defer></script>
+{% endblock %}
 {% block main %}
 <section><div class="wrap hero">
   <div>

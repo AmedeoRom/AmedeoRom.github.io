@@ -2,7 +2,7 @@
 {% import "macros.html" as m %}
 {% block title %}Research · {{ site.name }}{% endblock %}
 {% block main %}
-<div class="page"><div class="wrap narrow">
+<div class="page"><div class="wrap">
   <h1>Research</h1>
   {% set d = research.diagram %}
   <figure class="diagram">
@@ -10,16 +10,30 @@
     <figcaption>Tap the diagram to see it full size. Download it as
       <a href="{{ d.png }}" download>PNG</a> or <a href="{{ d.pdf }}" download>PDF</a>.</figcaption>
   </figure>
-  {% for heading, topics in [("Current research", research.current), ("Previous research", research.previous)] %}
-  <h2>{{ heading }}</h2>
-  <ul class="rows">
-  {% for t in topics %}<li>
-    <h3>{{ t.title }}</h3>
-    {{ m.picture(t) }}
-    <p>{{ t.text }}</p>
-    <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
-  </li>{% endfor %}
-  </ul>
-  {% endfor %}
+  {% set groups = [("Current research", "cur", research.current), ("Previous research", "prev", research.previous)] %}
+  <div class="codex" id="codex">
+    <nav class="codex-index" aria-label="Research topics">
+      {% set n = namespace(i=0) %}
+      {% for heading, kind, topics in groups %}
+      <p class="group {{ kind }}">{{ heading }}</p>
+      <ul>{% for t in topics %}{% set n.i = n.i + 1 %}
+        <li><a class="{{ kind }}" href="#topic-{{ n.i }}">{{ t.title }}</a></li>{% endfor %}
+      </ul>
+      {% endfor %}
+    </nav>
+    <div class="codex-entries">
+      {% set n = namespace(i=0) %}
+      {% for heading, kind, topics in groups %}{% for t in topics %}{% set n.i = n.i + 1 %}
+      <article class="entry {{ kind }}" id="topic-{{ n.i }}" aria-labelledby="topic-{{ n.i }}-title">
+        <p class="meta">{{ heading }}</p>
+        <h2 id="topic-{{ n.i }}-title">{{ t.title }}</h2>
+        {{ m.picture(t) }}
+        <p>{{ t.text }}</p>
+        <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
+      </article>
+      {% endfor %}{% endfor %}
+    </div>
+  </div>
 </div></div>
+<script src="codex.js" defer></script>
 {% endblock %}

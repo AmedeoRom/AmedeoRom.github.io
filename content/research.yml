@@ -35,7 +35,7 @@ current:
       Gaia has revealed a population of dormant black holes: black holes that emit no
       X-rays and are betrayed by the motion of their low-mass companion stars. Its fourth
       data release brought the sample to 26. With my collaborators, through binary
-      population synthesis we investigated the formation of these systems , and what they tell us about
+      population synthesis we investigated the formation of these systems, and what they tell us about
       natal kicks, mass transfer and metallicity. Our latest results suggest that a
       significant fraction of Galactic black holes receive a non-negligible kick at birth.
     links:
@@ -43,21 +43,6 @@ current:
         url: https://arxiv.org/abs/2612.19351
       - label: Formation of the Gaia black holes (2026)
         url: https://doi.org/10.1051/0004-6361/202660419
-previous:
-  - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
-    text: >-
-      To form black hole binaries that can quickly merge and emit detectable
-      gravitational waves, isolated massive binaries might need mass transfer events to
-      alter their orbital architecture. If these events lead the binary to merge before
-      forming a black hole binary, and the accretor is a neutron star or a black hole,
-      they could form hypothetical Thorne-Żytkow objects. I studied how the expansion of
-      donor stars, and therefore the evolution of their structure, affects both the
-      formation rates of gravitational wave sources and the birth of hybrid stars.
-    links:
-      - label: The role of stellar expansion (2023)
-        url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..706R/abstract
-      - label: Convective envelopes in massive stars (2025)
-        url: https://ui.adsabs.harvard.edu/abs/2024arXiv241017315R/abstract
   - title: New evolutionary models for black hole progenitors
     text: >-
       One of the great sources of uncertainty in our understanding of black hole
@@ -73,6 +58,21 @@ previous:
         url: https://ui.adsabs.harvard.edu/abs/2024ApJ...964L..23R/abstract
       - label: "Second paper: H-rich Wolf-Rayet formation (2025)"
         url: https://ui.adsabs.harvard.edu/abs/2024arXiv240714165G/abstract
+previous:
+  - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
+    text: >-
+      To form black hole binaries that can quickly merge and emit detectable
+      gravitational waves, isolated massive binaries might need mass transfer events to
+      alter their orbital architecture. If these events lead the binary to merge before
+      forming a black hole binary, and the accretor is a neutron star or a black hole,
+      they could form hypothetical Thorne-Żytkow objects. I studied how the expansion of
+      donor stars, and therefore the evolution of their structure, affects both the
+      formation rates of gravitational wave sources and the birth of hybrid stars.
+    links:
+      - label: The role of stellar expansion (2023)
+        url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..706R/abstract
+      - label: Convective envelopes in massive stars (2025)
+        url: https://ui.adsabs.harvard.edu/abs/2024arXiv241017315R/abstract
   - title: Degeneracy of theoretical models for massive binaries
     text: >-
       Evolutionary models do not always agree with each other. Whether from different

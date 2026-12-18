@@ -29,51 +29,51 @@ teaching:
 mentoring:
   groups:
     - title: "University of Heidelberg · 2026–2027"
-      intro: "Students I have mentored in Heidelberg. These are their projects, which we develop together:"
+      intro: "Students I have mentored in Heidelberg."
       students:
         - name: Christian Burt
           honours: PhD student
           period: "2026–2027 · ongoing"
           current: true
           work: >-
-            Together we are investigating the evolution of massive and very massive stars in
-            binaries, and the formation of Gaia black hole binaries.
+            Evolution of massive and very massive stars in binaries, and the formation of Gaia
+            black hole binaries.
         - name: Franca de Domenico-Langer
           honours: Master student
           period: "2026–2027 · ongoing"
           current: true
           work: >-
-            For her thesis, we are developing together a new mass-loss methodology for highly
-            rotating Population III very massive stars that display rotation-driven inflation.
+            Master's thesis on a new mass-loss methodology for highly rotating Population III very
+            massive stars that display rotation-driven inflation.
         - name: Anna John
           honours: High-school student
           period: "2026–2027"
           work: >-
-            Working with me, she used the StarTrack population synthesis code with updated
-            winds to understand the final black hole mass as a function of initial mass and
-            metallicity, and then the black hole populations in the Milky Way with StarEstate.
+            Used the StarTrack population synthesis code with updated winds to study the final
+            black hole mass as a function of initial mass and metallicity, and the black hole
+            population of the Milky Way with StarEstate.
     - title: "University of California, San Diego · 2025–2027"
       intro: >-
-        In 2025 I mentored 10 undergraduate and 2 high-school students at UC San Diego. I was
-        the main mentor of three undergraduates:
+        In 2025 I mentored 10 undergraduate and 2 high-school students at UC San Diego,
+        including three undergraduates for whom I was the main mentor:
       students:
         - name: Laya Binu
           honours: Undergraduate, University of California, San Diego · UCSD URS Fellow and NSF-CIERA REU Fellow
           period: "2025–2027 · ongoing"
           current: true
           work: >-
-            We compared in depth the population synthesis codes StarTrack and COMPAS, and Laya
-            made their assumptions uniform to draw population estimates of black holes in
-            different metallicity environments. Her paper is ready to be submitted.
+            In-depth comparison of the population synthesis codes StarTrack and COMPAS, with
+            uniform assumptions, to estimate black hole populations at different metallicities.
+            Paper ready for submission.
         - name: Khushi Karthikeyan
           honours: Undergraduate, University of Chicago · Finalist, 2026 Regeneron Science Talent Search
           period: "2025–2027 · ongoing"
           current: true
           work: >-
-            Together we use detailed MESA simulations of stars between 200 and 1000 solar
-            masses, from solar metallicity to Population II stars, to study the formation of
-            light intermediate-mass black holes through different prescriptions for
-            core-collapse supernovae and pair-instability. Her paper is ready to be submitted.
+            Detailed MESA simulations of stars between 200 and 1000 solar masses, from solar
+            metallicity to Population II, to study the formation of light intermediate-mass black
+            holes under different prescriptions for core-collapse supernovae and
+            pair-instability. Paper ready for submission.
         - name: Feranmi Falodun
           honours: Undergraduate, California State University · CalBridge Fellow
           period: "2025"
