@@ -9,12 +9,14 @@
   <p class="legend"><span class="key education"></span> Education <span class="key research"></span> Research</p>
   <div class="timeline" style="grid-template-columns:minmax(0,1fr) 32px repeat({{ line.side }},minmax(0,1fr));grid-template-rows:repeat({{ line.rows }},minmax(20px,auto))">
     <div class="spine" aria-hidden="true" style="grid-row:1/-1"></div>
-    {% for n in line.nodes %}
+    {% for n in line.nodes %}{% if n.kind == "event" %}
+    <div class="spine-gap" aria-hidden="true" style="grid-row:{{ n.top }}/{{ n.bottom }}"></div>{% endif %}
     <div class="node {{ n.kind }} {{ 'main' if n.lane == 0 else 'side' }}" style="grid-column:{{ n.column }};grid-row:{{ n.top }}/{{ n.bottom }}">
       <button type="button" aria-describedby="pop-{{ loop.index }}">
         <span class="when">{{ n.from_ }} – {{ n.to }}</span>
         <span class="what">{{ n.title }}</span>
         <span class="where">{{ n.place }}</span>
+        {% if n.tag %}<span class="status">{{ n.tag }}</span>{% endif %}
       </button>
       <div class="pop" role="tooltip" id="pop-{{ loop.index }}"><div>
         <strong>{{ n.title }}</strong>

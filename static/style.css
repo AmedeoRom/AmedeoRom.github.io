@@ -201,3 +201,12 @@ h3.group{margin-top:32px;color:var(--amber)}
 
 /* Footer credit and disclaimer */
 .credit{margin:12px 0 0;max-width:80ch;font-size:14px;line-height:22px;color:var(--muted)}
+
+/* Timeline event (for example the 2020 lockdown): its own tone, dashed box, dashed spine */
+.node.event{--tone:#ff6b5e}
+.node.event button{border:1px dashed var(--tone);border-left:3px solid var(--tone);background:linear-gradient(135deg,#2a1218,var(--panel) 55%)}
+.node.event button:hover,.node.event button:focus-visible,.node.event.open button{box-shadow:0 0 14px rgba(255,107,94,.28)}
+.status{margin-top:4px;color:var(--tone);font:700 12px/16px var(--head);letter-spacing:.14em;text-transform:uppercase}
+.spine-gap{grid-column:2;justify-self:center;width:6px;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(180deg,transparent 0 7px,#060d18 7px 14px)}
+.node.event .pop strong{color:var(--tone)}

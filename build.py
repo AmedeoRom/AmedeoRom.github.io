@@ -107,7 +107,8 @@ def timeline(items):
             raise SystemExit(f"timeline.yml: {n['title']} must end after it starts")
     lanes = []
     for n in sorted(nodes, key=lambda n: n["a"] - n["b"]):  # longest first: they form the main line
-        free = next((i for i, lane in enumerate(lanes) if all(n["b"] <= o["a"] or n["a"] >= o["b"] for o in lane)), None)
+        first = 1 if n.get("kind") == "event" and lanes else 0  # events are always drawn on the right
+        free = next((i for i, lane in enumerate(lanes) if i >= first and all(n["b"] <= o["a"] or n["a"] >= o["b"] for o in lane)), None)
         if free is None:
             free = len(lanes)
             lanes.append([])
