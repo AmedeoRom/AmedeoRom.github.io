@@ -40,11 +40,16 @@ localStorage.setItem('introAt',now);document.documentElement.classList.add('intr
   </div>
 </div></section>
 
-<section class="band" id="updates"><div class="wrap narrow">
-  <h2>Updates</h2>
+<section class="band" id="news"><div class="wrap narrow">
+  <h2>News</h2>
+  <aside class="callout slim" aria-labelledby="thesis-news">
+    <h3 id="thesis-news">Looking for Master's students</h3>
+    <p>I am looking for Master's students for thesis projects on very massive stars, gravitational-wave
+      astronomy and black holes, in Heidelberg or remotely. <a href="teaching.html#thesis">Details and how to apply</a></p>
+  </aside>
   {% if updates %}
   <ul class="rows">{% for u in updates[:3] %}{{ m.update(u) }}{% endfor %}</ul>
-  <a href="updates.html">All updates</a>
+  <a href="updates.html">All news</a>
   {% else %}<p>No news yet. Check back soon.</p>{% endif %}
 </div></section>
 

@@ -219,3 +219,5 @@ h3.group{margin-top:32px;color:var(--amber)}
 .callout ul{margin:0 0 12px;padding-left:20px}
 .callout li{margin-bottom:6px}
 .callout>:last-child{margin-bottom:0}
+.callout.slim{margin:12px 0 20px;padding:14px 20px}
+.callout h3{margin:0 0 6px;font-size:20px;line-height:26px;color:var(--cyan)}

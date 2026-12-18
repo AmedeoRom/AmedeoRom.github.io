@@ -3,7 +3,7 @@
 {% block main %}
 <div class="page"><div class="wrap narrow">
   <h1>Teaching and students</h1>
-  <aside class="callout" aria-labelledby="thesis-title">
+  <aside class="callout" id="thesis" aria-labelledby="thesis-title">
     <h2 id="thesis-title">Master's thesis projects</h2>
     <p>I am looking for Master's students who would like to do a thesis on very massive stars,
       gravitational-wave astronomy and black holes.</p>
@@ -22,14 +22,14 @@
   <p class="legend"><span class="key research"></span> Currently mentoring <span class="key"></span> Past students</p>
   {% for g in teaching.mentoring.groups %}
   <h3 class="group">{{ g.title }}</h3>
-  <p>{{ g.intro }}</p>
-  <ul class="rows">
+  <p>{{ g.intro }}{% if g.url %} <a href="{{ g.url }}">{{ g.link_label }}</a>{% endif %}</p>
+  {% if g.students %}<ul class="rows">
   {% for s in g.students %}<li class="{{ 'current' if s.current else 'past' }}">
     <h3>{{ s.name }}</h3>
     <p class="meta">{{ s.honours }}<br>{{ s.period }}</p>
     {% if s.work %}<p>{{ s.work }}</p>{% endif %}
   </li>{% endfor %}
-  </ul>
+  </ul>{% endif %}
   {% endfor %}
   <h2 style="margin-top:48px">Teaching</h2>
   <ul class="rows">

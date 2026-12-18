@@ -8,15 +8,6 @@ teaching:
     subtitle: University of California, San Diego · 2025
     text: >-
       Laboratories and lectures on massive star evolution, stellar winds and the use of MESA.
-  - title: Orbyts Fellow
-    subtitle: Bringing research to high schools · 2024
-    text: >-
-      Orbyts partners scientists with schools so that students can take part in real
-      research. I led five months of experiments with 12 high school students from groups
-      underrepresented in STEM, working remotely with the Liceo Scientifico Galileo Ferraris
-      in Turin on stellar physics, population synthesis and exoplanets in the Milky Way.
-    url: https://www.orbyts.org/
-    link_label: Orbyts website
   - title: MESA summer school
     subtitle: Teaching assistant · Budapest · August 2023
     text: >-
@@ -77,3 +68,17 @@ mentoring:
         - name: Feranmi Falodun
           honours: Undergraduate, California State University · CalBridge Fellow
           period: "2025"
+    - title: "Liceo Scientifico Galileo Ferraris, Turin · 2025"
+      intro: >-
+        In 2025 I mentored three high-school students remotely from the Liceo Scientifico
+        Galileo Ferraris. Their project used population synthesis to study habitable planets
+        in the Milky Way.
+    - title: "Orbyts Fellow · 2024"
+      intro: >-
+        Orbyts partners scientists with schools so that students can take part in real
+        research. As an Orbyts Fellow I led five months of experiments with 12 high-school
+        students from groups underrepresented in STEM, working remotely with the Liceo
+        Scientifico Galileo Ferraris in Turin on stellar physics, population synthesis and
+        exoplanets in the Milky Way.
+      url: https://www.orbyts.org/
+      link_label: Orbyts website
