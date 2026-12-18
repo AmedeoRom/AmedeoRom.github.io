@@ -137,5 +137,6 @@ footer{border-top:1px solid var(--line);background:rgba(5,11,20,.85);padding:32p
 .diagram figcaption{margin-top:8px;color:var(--muted)}
 
 /* Highlighted students and group headings */
-.rows>li.featured{border-left-color:var(--amber)}
+.rows>li.current{border-left-color:var(--amber)}
+.rows>li.past{border-left-color:var(--cyan)}
 h3.group{margin-top:32px;color:var(--amber)}

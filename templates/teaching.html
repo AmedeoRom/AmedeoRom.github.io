@@ -4,13 +4,14 @@
 <div class="page"><div class="wrap narrow">
   <h1>Teaching and students</h1>
   <h2 style="margin-top:48px">Students</h2>
+  <p class="meta">Amber: students I am still mentoring. Blue: past students.</p>
   {% for g in teaching.mentoring.groups %}
   <h3 class="group">{{ g.title }}</h3>
   <p>{{ g.intro }}</p>
   <ul class="rows">
-  {% for s in g.students %}<li{% if g.highlight %} class="featured"{% endif %}>
+  {% for s in g.students %}<li class="{{ 'current' if s.current else 'past' }}">
     <h3>{{ s.name }}</h3>
-    <p class="meta">{{ s.honours }}</p>
+    <p class="meta">{{ s.honours }}<br>{{ s.period }}</p>
     {% if s.work %}<p>{{ s.work }}</p>{% endif %}
   </li>{% endfor %}
   </ul>

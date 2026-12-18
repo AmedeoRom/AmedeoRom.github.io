@@ -136,6 +136,11 @@ comparator:
 software:
   - title: StarTrack
     tagline: A rapid population synthesis code for binary stars
+    image: startrack.jpg
+    alt: Chalk drawing of binary stars and merging black holes, with a flying saucer carrying six members of the StarTrack team
+    caption: >-
+      This was the original image of our StarTrack team on
+      <a href="https://startrackworks.camk.edu.pl/">Chris' website</a>.
     text: >-
       I am the last PhD student of the late Krzysztof Belczynski, creator of StarTrack, and
       one of the main developers and users of this population synthesis code. I use it with
