@@ -1,4 +1,4 @@
-// Opening screen on the home page. Skippable, shown once per visit.
+// Opening screen on the home page. Skippable, shown at most once every 30 minutes; index.html?intro replays it.
 (function () {
   const root = document.documentElement;
   const box = document.getElementById('intro');
@@ -12,7 +12,7 @@
     if (done) return;
     done = true;
     timers.forEach(clearTimeout);
-    try { sessionStorage.setItem('intro', '1'); } catch (e) {}
+    try { localStorage.setItem('intro-ts', String(Date.now())); } catch (e) {}
     parts.forEach(p => p.removeAttribute('inert'));
     box.classList.add('leave');
     setTimeout(() => root.classList.remove('intro'), 650);

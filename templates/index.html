@@ -2,8 +2,10 @@
 {% block title %}{{ site.name }} · Very massive stars and black holes{% endblock %}
 {% block head %}
 <script>
-// Opening screen: once per visit, never with reduced motion. Added before the page paints.
-(function(){try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('intro')){document.documentElement.classList.add('intro')}}catch(e){}})();
+// Opening screen: at most once every 30 minutes, or whenever the address ends in ?intro. Never with reduced motion.
+(function(){try{var t=+localStorage.getItem('introAt')||0,now=Date.now();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&(/[?&]intro(&|=|$)/.test(location.search)||now-t>18e5||t>now)){
+localStorage.setItem('introAt',now);document.documentElement.classList.add('intro')}}catch(e){}})();
 </script>
 {% endblock %}
 {% block overlay %}
