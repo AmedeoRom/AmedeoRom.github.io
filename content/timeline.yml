@@ -23,5 +23,5 @@
    text: "Spectroscopic survey of regional stratospheric ozone abundances."}
 - {start: "10/2013", end: "10/2017", kind: education, title: "Bachelor's in Physics", place: "University of Torino, Italy",
    text: "Bachelor's degree at the Department of Physics."}
-- {start: "02/2020", end: "10/2020", kind: event, title: COVID-19 lockdown, place: "Between positions", tag: "Status: lockdown",
+- {start: "02/2020", end: "10/2020", kind: event, title: COVID-19, place: "Between positions", tag: "Status: lockdown",
    text: "Pandemic restrictions across Europe, between the traineeship at the Max Planck Institute and the start of the PhD."}

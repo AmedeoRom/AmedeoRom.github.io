@@ -3,6 +3,21 @@
 {% block main %}
 <div class="page"><div class="wrap narrow">
   <h1>Teaching and students</h1>
+  <aside class="callout" aria-labelledby="thesis-title">
+    <h2 id="thesis-title">Master's thesis projects</h2>
+    <p>I am looking for Master's students who would like to do a thesis on very massive stars,
+      gravitational-wave astronomy and black holes.</p>
+    <ul>
+      <li><strong>If you study in Heidelberg</strong>, you can contact me directly.</li>
+      <li><strong>If you study elsewhere</strong>, you can still do your thesis with me, with the approval of
+        your local supervisor. You can work remotely, or come to Heidelberg using mobility funding such as an
+        <a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students">Erasmus Traineeship</a>
+        or another grant.</li>
+    </ul>
+    <p>Have a look at the <a href="https://docs.google.com/document/d/1W3uJrtth1nfglh2-sqh0PTdSYww_IDrbLnVdys4IfpM/edit?usp=sharing">list of potential projects</a>
+      that I can supervise together with some of my collaborators, then write to me at
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </aside>
   <h2 style="margin-top:48px">Students</h2>
   <p class="legend"><span class="key research"></span> Currently mentoring <span class="key"></span> Past students</p>
   {% for g in teaching.mentoring.groups %}

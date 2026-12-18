@@ -210,3 +210,12 @@ h3.group{margin-top:32px;color:var(--amber)}
 .spine-gap{grid-column:2;justify-self:center;width:6px;z-index:1;pointer-events:none;
   background:repeating-linear-gradient(180deg,transparent 0 7px,#060d18 7px 14px)}
 .node.event .pop strong{color:var(--tone)}
+
+/* Call-out box, for example the Master's thesis invitation on the Teaching page */
+.callout{margin:32px 0 0;padding:20px 24px;background:linear-gradient(135deg,#102640,var(--panel) 45%);border-left:3px solid var(--cyan);
+  clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.callout h2{margin:0 0 12px;font-size:24px;line-height:30px}
+.callout h2::before,.callout h2::after{content:none}
+.callout ul{margin:0 0 12px;padding-left:20px}
+.callout li{margin-bottom:6px}
+.callout>:last-child{margin-bottom:0}
