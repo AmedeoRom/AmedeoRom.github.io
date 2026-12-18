@@ -134,6 +134,13 @@ comparator:
     (behind the menu button on narrow screens).
   url: https://amedeorom.github.io/Stellar_Winds_Atlas/
 software:
+  - title: StarTrack
+    tagline: A rapid population synthesis code for binary stars
+    text: >-
+      I am the last PhD student of the late Krzysztof Belczynski, creator of StarTrack, and
+      one of the main developers and users of this population synthesis code. I use it with
+      updated wind prescriptions to study black holes and gravitational wave sources.
+    url: https://github.com/aleole/StarTrack
   - title: StarEstate
     tagline: A galactic population synthesis code
     image: StarEstate.png

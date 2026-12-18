@@ -132,6 +132,10 @@ footer{border-top:1px solid var(--line);background:rgba(5,11,20,.85);padding:32p
 /* "hidden" must win over button styling */
 [hidden]{display:none!important}
 /* Diagram at the top of the Research page, wider than the text column */
-.diagram{margin:0 0 48px;width:min(1040px,100vw - 48px);position:relative;left:50%;transform:translateX(-50%)}
+.diagram{margin:0 0 48px}
 .diagram img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .diagram figcaption{margin-top:8px;color:var(--muted)}
+
+/* Highlighted students and group headings */
+.rows>li.featured{border-left-color:var(--amber)}
+h3.group{margin-top:32px;color:var(--amber)}

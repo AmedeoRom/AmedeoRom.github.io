@@ -27,14 +27,43 @@ teaching:
     url: https://docs.mesastar.org/
     link_label: MESA documentation
 mentoring:
-  intro: >-
-    In 2025 and 2026 I mentored 10 undergraduate and 2 high-school students at UC San Diego.
-    I was the main mentor of:
-  students:
-    - name: Laya Binu
-      honours: UCSD URS Fellow and NSF-CIERA REU Fellow
-      work: "First author of “The Structured Uncertainty of Massive Stars: Population-Level Differences in Rapid Population Synthesis” (under preparation)."
-    - name: Feranmi Falodun
-      honours: CalBridge Fellow
-    - name: Khushi Karthikeyan
-      honours: Finalist, 2026 Regeneron Science Talent Search
+  groups:
+    - title: "2025–2027"
+      intro: >-
+        In 2025 I mentored 10 undergraduate and 2 high-school students at UC San Diego. Two
+        of them, whom I am still mentoring through 2027, carried out the main research
+        projects:
+      highlight: true
+      students:
+        - name: Laya Binu
+          honours: UCSD URS Fellow and NSF-CIERA REU Fellow
+          work: >-
+            Made an in-depth comparison between the population synthesis codes StarTrack and
+            COMPAS, and made their assumptions uniform to draw population estimates of black
+            holes in different metallicity environments (paper ready to be submitted).
+        - name: Khushi Karthikeyan
+          honours: Finalist, 2026 Regeneron Science Talent Search
+          work: >-
+            We use detailed MESA simulations of stars between 200 and 1000 solar masses, from
+            solar metallicity to Population II stars, to study the formation of light
+            intermediate-mass black holes through different prescriptions for core-collapse
+            supernovae and pair-instability (paper ready to be submitted).
+    - title: "2025"
+      intro: "Other students I mentored in 2025:"
+      students:
+        - name: Feranmi Falodun
+          honours: CalBridge Fellow
+    - title: "2026–2027"
+      intro: I was the mentor of
+      students:
+        - name: Franca de Domenico-Langer
+          honours: Master student
+          work: >-
+            I supervised her thesis to develop a new mass-loss methodology for highly rotating
+            Population III very massive stars that display rotation-driven inflation.
+        - name: Anna John
+          honours: High-school student
+          work: >-
+            She used the StarTrack population synthesis code with updated winds to understand
+            the final black hole mass as a function of initial mass and metallicity, and the
+            black hole populations in the Milky Way with StarEstate.
