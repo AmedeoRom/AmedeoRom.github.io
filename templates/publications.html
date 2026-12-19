@@ -3,6 +3,8 @@
 {% block main %}
 <div class="page"><div class="wrap narrow">
   <h1>Publications</h1>
+  {{ m.counters([("First author", groups.first|length), ("Other main author", groups.second|length), ("Co-author", groups.other|length + groups.misc|length)],
+      "Papers listed on this page. The counters update automatically with the list.") }}
   <p><a href="{{ site.links.ads_library }}">Published peer-reviewed papers</a>{% if site.links.ads_submitted %} · <a href="{{ site.links.ads_submitted }}">Submitted papers to peer review</a>{% endif %}</p>
   {% for key, label in [('first','First author'),('second','Second author'),('other','Co-author'),('misc','Miscellaneous co-authorships')] %}
   {% if groups[key] %}
@@ -10,4 +12,5 @@
   <ul class="rows">{% for p in groups[key] %}{{ m.paper(p) }}{% endfor %}</ul>
   {% endif %}{% endfor %}
 </div></div>
+<script src="counters.js" defer></script>
 {% endblock %}

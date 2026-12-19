@@ -22,3 +22,17 @@
 {% for r in rows %}<li class="year-row"><span class="meta">{{ r.year }}</span><span>{{ r.what }}{% if r.invited %} <span class="tag">Invited</span>{% endif %}</span></li>
 {% endfor %}</ul>
 {%- endmacro %}
+
+{% macro counters(items, note) %}
+{% set most = items|map(attribute=1)|max %}
+<section class="counters c{{ items|length }}" aria-label="{{ note }}">
+  {% for label, n in items %}
+  <div class="counter" role="group" aria-label="{{ n }} {{ label }}">
+    <span class="n" data-n="{{ n }}" aria-hidden="true">{{ n }}</span>
+    <span class="l" aria-hidden="true">{{ label }}</span>
+    <span class="gauge" aria-hidden="true"><i style="--p:{{ (n * 100 / most)|round|int if most else 0 }}%"></i></span>
+  </div>
+  {% endfor %}
+</section>
+<p class="meta counters-note">{{ note }}</p>
+{% endmacro %}

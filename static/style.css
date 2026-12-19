@@ -238,3 +238,5 @@ h3.group{margin-top:32px;color:var(--amber)}
 .counters{padding:0;border:0}
 .counter{display:flex;flex-direction:column}
 .counter .l{flex:1}
+.counters.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:560px){.counters.c3{gap:8px}.counters.c3 .counter{padding:12px 10px 14px}.counters.c3 .l{font-size:11px;letter-spacing:.08em}}

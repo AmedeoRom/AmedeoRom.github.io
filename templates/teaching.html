@@ -8,17 +8,8 @@
     {% for s in g.students or [] %}{% set _ = counts.update({s.level: counts[s.level] + 1}) %}{% endfor %}
     {% for u in g.unnamed or [] %}{% set _ = counts.update({u.level: counts[u.level] + u.count}) %}{% endfor %}
   {% endfor %}
-  {% set most = counts.values()|max %}
-  <section class="counters" aria-label="Students mentored">
-    {% for key, label in [("highschool", "High school"), ("undergrad", "Undergraduate / Bachelor"), ("master", "Master"), ("phd", "PhD")] %}
-    <div class="counter" role="group" aria-label="{{ counts[key] }} {{ label }} students">
-      <span class="n" data-n="{{ counts[key] }}" aria-hidden="true">{{ counts[key] }}</span>
-      <span class="l" aria-hidden="true">{{ label }}</span>
-      <span class="gauge" aria-hidden="true"><i style="--p:{{ (counts[key] * 100 / most)|round|int if most else 0 }}%"></i></span>
-    </div>
-    {% endfor %}
-  </section>
-  <p class="meta counters-note">Students I have mentored or am mentoring, including those not named below.</p>
+  {{ m.counters([("PhD", counts.phd), ("Master", counts.master), ("Undergraduate / Bachelor", counts.undergrad), ("High school", counts.highschool)],
+      "Students I have mentored or am mentoring, including those not named below.") }}
   <aside class="callout" id="thesis" aria-labelledby="thesis-title">
     <h2 id="thesis-title">Master's thesis projects</h2>
     <p>I co-supervise Master's theses on very massive stars, gravitational-wave astronomy and black holes,
