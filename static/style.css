@@ -221,3 +221,20 @@ h3.group{margin-top:32px;color:var(--amber)}
 .callout>:last-child{margin-bottom:0}
 .callout.slim{margin:12px 0 20px;padding:14px 20px}
 .callout h3{margin:0 0 6px;font-size:20px;line-height:26px;color:var(--cyan)}
+
+/* Student flags and counters */
+.flag{display:inline-block;margin-left:8px;padding:0 8px;border:1px solid var(--cyan);vertical-align:middle;
+  font:700 12px/20px var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.counters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:32px 0 8px}
+.counter{position:relative;padding:14px 16px 16px;background:linear-gradient(135deg,#102640,var(--panel) 45%);border-top:2px solid var(--cyan);
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.counter .n{display:block;font:700 56px/60px var(--head);letter-spacing:.04em;color:var(--text);text-shadow:0 0 18px rgba(95,212,255,.5);font-variant-numeric:tabular-nums}
+.counter .l{display:block;margin:2px 0 12px;font:700 13px/18px var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.gauge{display:block;height:4px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 6px)}
+.gauge i{display:block;height:100%;width:var(--p);background:var(--amber);box-shadow:0 0 8px rgba(255,165,60,.6);transition:width 1s ease-out}
+.counters.pre .gauge i{width:0}
+.counters-note{margin:0 0 8px}
+@media (max-width:560px){.counters{grid-template-columns:repeat(2,minmax(0,1fr))}.counter .n{font-size:44px;line-height:48px}}
+.counters{padding:0;border:0}
+.counter{display:flex;flex-direction:column}
+.counter .l{flex:1}

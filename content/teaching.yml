@@ -17,27 +17,30 @@ teaching:
       common envelope event, and calculated its outcome.
     url: https://docs.mesastar.org/
     link_label: MESA documentation
+# Students. "level" is highschool, undergrad (also for bachelor), master or phd. The counters on the page add up
+# every student with a name and every number listed under "unnamed" (students not named on the page).
+# To add a student: copy one block under "students" and set its level. To add unnamed students: add a line under "unnamed".
 mentoring:
   groups:
     - title: "University of Heidelberg · 2026–2027"
       intro: "Students I have mentored in Heidelberg."
       students:
         - name: Christian Burt
-          honours: PhD student
+          level: phd
           period: "2026–2027 · ongoing"
           current: true
           work: >-
             Evolution of massive and very massive stars in binaries, and the formation of Gaia
             black hole binaries.
         - name: Franca de Domenico-Langer
-          honours: Master student
+          level: master
           period: "2026–2027 · ongoing"
           current: true
           work: >-
             Master's thesis on a new mass-loss methodology for highly rotating Population III very
             massive stars that display rotation-driven inflation.
         - name: Anna John
-          honours: High-school student
+          level: highschool
           period: "2026–2027"
           work: >-
             Used the StarTrack population synthesis code with updated winds to study the final
@@ -47,9 +50,13 @@ mentoring:
       intro: >-
         In 2025 I mentored 10 undergraduate and 2 high-school students at UC San Diego,
         including three undergraduates for whom I was the main mentor:
+      unnamed:
+        - {level: undergrad, count: 7}
+        - {level: highschool, count: 2}
       students:
         - name: Laya Binu
-          honours: Undergraduate, University of California, San Diego · UCSD URS Fellow and NSF-CIERA REU Fellow
+          level: undergrad
+          honours: University of California, San Diego · UCSD URS Fellow and NSF-CIERA REU Fellow
           period: "2025–2027 · ongoing"
           current: true
           work: >-
@@ -57,7 +64,8 @@ mentoring:
             uniform assumptions, to estimate black hole populations at different metallicities.
             Paper ready for submission.
         - name: Khushi Karthikeyan
-          honours: Undergraduate, University of Chicago · Finalist, 2026 Regeneron Science Talent Search
+          level: undergrad
+          honours: University of Chicago · Finalist, 2026 Regeneron Science Talent Search
           period: "2025–2027 · ongoing"
           current: true
           work: >-
@@ -66,13 +74,16 @@ mentoring:
             holes under different prescriptions for core-collapse supernovae and
             pair-instability. Paper ready for submission.
         - name: Feranmi Falodun
-          honours: Undergraduate, California State University · CalBridge Fellow
+          level: undergrad
+          honours: California State University · CalBridge Fellow
           period: "2025"
     - title: "Liceo Scientifico Galileo Ferraris, Turin · 2025"
       intro: >-
         In 2025 I mentored three high-school students remotely from the Liceo Scientifico
         Galileo Ferraris. Their project used population synthesis to study habitable planets
         in the Milky Way.
+      unnamed:
+        - {level: highschool, count: 3}
     - title: "Orbyts Fellow · 2024"
       intro: >-
         Orbyts partners scientists with schools so that students can take part in real
@@ -80,5 +91,7 @@ mentoring:
         students from groups underrepresented in STEM, working remotely with the Liceo
         Scientifico Galileo Ferraris in Turin on stellar physics, population synthesis and
         exoplanets in the Milky Way.
+      unnamed:
+        - {level: highschool, count: 12}
       url: https://www.orbyts.org/
       link_label: Orbyts website

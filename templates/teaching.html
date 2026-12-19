@@ -3,19 +3,36 @@
 {% block main %}
 <div class="page"><div class="wrap narrow">
   <h1>Teaching and students</h1>
+  {% set counts = {"highschool": 0, "undergrad": 0, "master": 0, "phd": 0} %}
+  {% for g in teaching.mentoring.groups %}
+    {% for s in g.students or [] %}{% set _ = counts.update({s.level: counts[s.level] + 1}) %}{% endfor %}
+    {% for u in g.unnamed or [] %}{% set _ = counts.update({u.level: counts[u.level] + u.count}) %}{% endfor %}
+  {% endfor %}
+  {% set most = counts.values()|max %}
+  <section class="counters" aria-label="Students mentored">
+    {% for key, label in [("highschool", "High school"), ("undergrad", "Undergraduate / Bachelor"), ("master", "Master"), ("phd", "PhD")] %}
+    <div class="counter" role="group" aria-label="{{ counts[key] }} {{ label }} students">
+      <span class="n" data-n="{{ counts[key] }}" aria-hidden="true">{{ counts[key] }}</span>
+      <span class="l" aria-hidden="true">{{ label }}</span>
+      <span class="gauge" aria-hidden="true"><i style="--p:{{ (counts[key] * 100 / most)|round|int if most else 0 }}%"></i></span>
+    </div>
+    {% endfor %}
+  </section>
+  <p class="meta counters-note">Students I have mentored or am mentoring, including those not named below.</p>
   <aside class="callout" id="thesis" aria-labelledby="thesis-title">
     <h2 id="thesis-title">Master's thesis projects</h2>
-    <p>I am looking for Master's students who would like to do a thesis on very massive stars,
-      gravitational-wave astronomy and black holes.</p>
+    <p>I co-supervise Master's theses on very massive stars, gravitational-wave astronomy and black holes,
+      together with Prof. Michela Mapelli at the University of Heidelberg.</p>
     <ul>
-      <li><strong>If you study in Heidelberg</strong>, you can contact me directly.</li>
-      <li><strong>If you study elsewhere</strong>, you can still do your thesis with me, with the approval of
+      <li><strong>If you study in Heidelberg</strong>, get in touch with your interests and we will look at what
+        is possible, together with Prof. Mapelli.</li>
+      <li><strong>If you study elsewhere</strong>, you can still do your thesis with us, with the approval of
         your local supervisor. You can work remotely, or come to Heidelberg using mobility funding such as an
         <a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students">Erasmus Traineeship</a>
         or another grant.</li>
     </ul>
     <p>Have a look at the <a href="https://docs.google.com/document/d/1W3uJrtth1nfglh2-sqh0PTdSYww_IDrbLnVdys4IfpM/edit?usp=sharing">list of potential projects</a>
-      that I can supervise together with some of my collaborators, then write to me at
+      that we can supervise together with some of my collaborators, then write to me at
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   </aside>
   <h2 style="margin-top:48px">Students</h2>
@@ -25,8 +42,8 @@
   <p>{{ g.intro }}{% if g.url %} <a href="{{ g.url }}">{{ g.link_label }}</a>{% endif %}</p>
   {% if g.students %}<ul class="rows">
   {% for s in g.students %}<li class="{{ 'current' if s.current else 'past' }}">
-    <h3>{{ s.name }}</h3>
-    <p class="meta">{{ s.honours }}<br>{{ s.period }}</p>
+    <h3>{{ s.name }} <span class="flag">{{ {"highschool": "High school", "undergrad": "Undergraduate", "master": "Master", "phd": "PhD"}[s.level] }}</span></h3>
+    <p class="meta">{% if s.honours %}{{ s.honours }}<br>{% endif %}{{ s.period }}</p>
     {% if s.work %}<p>{{ s.work }}</p>{% endif %}
   </li>{% endfor %}
   </ul>{% endif %}
@@ -42,4 +59,5 @@
   </li>{% endfor %}
   </ul>
 </div></div>
+<script src="counters.js" defer></script>
 {% endblock %}
