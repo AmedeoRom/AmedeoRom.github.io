@@ -12,6 +12,26 @@ diagram:
     Wolf-Rayet star, ending as a black hole. Above 60: Wolf-Rayet star, then black hole.
     Supermassive stars: black hole directly.
 current:
+  - title: Gravitational-wave and multi-messenger astronomy
+    text: >-
+      Black holes and neutron stars are our main messengers from the end points of massive
+      stars. I build theoretical models of how these compact objects form, from the
+      detailed structure of their progenitors to full population synthesis, and test them
+      against gravitational-wave catalogues and Milky Way samples. The questions I am
+      pursuing, often together with Master's students and international collaborators, are
+      how explodability criteria and core-collapse and pair-instability supernova
+      prescriptions shape the mass distributions and gaps of black holes and neutron stars
+      across metallicities, including electron-capture supernovae and their natal kicks;
+      how triple stellar evolution, anchored to the multiplicity fractions of massive stars
+      measured by BLOeM in the Magellanic Clouds, changes the predicted populations of
+      compact remnants and gravitational-wave sources; and how the intermediate stages of
+      binary evolution set the yield of merging double compact objects, in codes ranging
+      from rapid population synthesis to detailed stellar evolution. The aim is a
+      consistent, comparable picture of compact-object formation across codes and
+      observables.
+    links:
+      - label: Master's thesis projects on these topics
+        url: teaching.html#thesis
   - title: Stellar Winds Atlas
     text: >-
       Since January 2025, I have been leading a long-term research programme, the Stellar
@@ -58,6 +78,15 @@ current:
         url: https://ui.adsabs.harvard.edu/abs/2024ApJ...964L..23R/abstract
       - label: "Second paper: H-rich Wolf-Rayet formation (2025)"
         url: https://ui.adsabs.harvard.edu/abs/2024arXiv240714165G/abstract
+  - title: Supermassive stars
+    text: >-
+      Supermassive stars, in particular the first (Population III) ones, may be among the
+      progenitors of the most massive black holes. I study two aspects of their evolution:
+      a self-consistent treatment of relativistic corrections to the stellar structure,
+      together with a criterion for the onset of relativistic collapse, and the mechanical
+      mass loss driven by rotation in Population III supermassive star models. Together,
+      they aim to establish how, and with what mass and angular momentum, these stars end
+      their lives.
 previous:
   - title: Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects
     text: >-
