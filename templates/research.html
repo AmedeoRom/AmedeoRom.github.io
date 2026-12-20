@@ -24,8 +24,9 @@
     <div class="codex-entries">
       {% set n = namespace(i=0) %}
       {% for heading, kind, topics in groups %}{% for t in topics %}{% set n.i = n.i + 1 %}
-      <article class="entry {{ kind }}" id="topic-{{ n.i }}" aria-labelledby="topic-{{ n.i }}-title">
+      <article class="entry {{ kind }}{% if t.logo %} has-logo{% endif %}" id="topic-{{ n.i }}" aria-labelledby="topic-{{ n.i }}-title">
         <p class="meta">{{ heading }}</p>
+        {% if t.logo %}<img class="entry-logo" src="images/{{ t.logo }}" alt="Stellar Winds Atlas logo" width="64" height="64">{% endif %}
         <h2 id="topic-{{ n.i }}-title">{{ t.title }}</h2>
         {{ m.picture(t) }}
         {% for para in t.text.split("\n") if para.strip() %}<p>{{ para }}</p>

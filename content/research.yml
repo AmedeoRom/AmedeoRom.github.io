@@ -34,6 +34,7 @@ current:
       gravitational-wave catalogues, and for the black holes and neutron stars of the Milky
       Way, be compared on equal terms.
   - title: Stellar Winds Atlas
+    logo: atlas-logo.png
     text: >-
       Since January 2025, I have been leading a long-term research programme, the Stellar
       Winds Atlas, to systematically map the evolution of massive stars and their final
@@ -151,7 +152,7 @@ collaborations:
       with several colleagues on the formation of life in other planetary environments
       and its potential signatures.
     url: https://www.exobiologie.fr/
-# Shown at the top of the Coding & tools page
+# Shown at the top of the Computational laboratory page
 comparator:
   title: Stellar Winds Atlas mass-loss comparator
   text: >-

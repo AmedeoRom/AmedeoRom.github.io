@@ -240,3 +240,16 @@ h3.group{margin-top:32px;color:var(--amber)}
 .counter .l{flex:1}
 .counters.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:560px){.counters.c3{gap:8px}.counters.c3 .counter{padding:12px 10px 14px}.counters.c3 .l{font-size:11px;letter-spacing:.08em}}
+
+/* Stellar Winds Atlas logo */
+.entry{position:relative}
+.entry-logo{position:absolute;top:36px;right:36px;width:64px;height:64px}
+.entry.has-logo h2{padding-right:88px}
+.logo-inline{width:56px;height:56px;align-self:center}
+.btn-logo{display:inline-flex;align-items:center;gap:10px}
+.btn-logo img{width:28px;height:28px}
+.rows>li.has-logo{position:relative}
+.rows>li.has-logo .meta{padding-right:64px}
+.logo-br{position:absolute;right:16px;bottom:14px;width:44px;height:44px}
+@media (max-width:760px){.entry-logo{top:14px;right:14px;width:48px;height:48px}.entry.has-logo h2{padding-right:60px}}
+.actions{align-items:center}

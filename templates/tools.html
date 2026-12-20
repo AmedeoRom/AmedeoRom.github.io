@@ -1,13 +1,14 @@
 {% extends "base.html" %}{% import "macros.html" as m %}
-{% block title %}Coding and tools · {{ site.name }}{% endblock %}
+{% block title %}Computational laboratory · {{ site.name }}{% endblock %}
 {% block main %}
 <div class="page"><div class="wrap">
-  <h1>Coding and tools</h1>
+  <h1>Computational laboratory</h1>
   {% set c = research.comparator %}
   <h2 id="comparator">{{ c.title }}</h2>
   <p>{{ c.text }}</p>
   <p>{{ c.example }}</p>
   <div class="actions">
+    <img class="logo-inline" src="images/atlas-logo.png" alt="Stellar Winds Atlas logo" width="56" height="56">
     <button type="button" class="btn primary" id="run" data-src="{{ c.url }}" data-title="{{ c.title }}" hidden>Run it on this page</button>
     <a class="btn" href="{{ c.url }}">Open it full screen</a>
   </div>

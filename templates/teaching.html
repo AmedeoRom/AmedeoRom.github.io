@@ -9,16 +9,17 @@
     {% for u in g.unnamed or [] %}{% set _ = counts.update({u.level: counts[u.level] + u.count}) %}{% endfor %}
   {% endfor %}
   {{ m.counters([("PhD", counts.phd), ("Master", counts.master), ("Undergraduate / Bachelor", counts.undergrad), ("High school", counts.highschool)],
-      "Students I have mentored or am mentoring, including those not named below.") }}
+      "Students I have mentored or am mentoring.") }}
   <aside class="callout" id="thesis" aria-labelledby="thesis-title">
     <h2 id="thesis-title">Master's thesis projects</h2>
-    <p>I co-supervise Master's theses on very massive stars, gravitational-wave astronomy and black holes,
-      together with Prof. Michela Mapelli at the University of Heidelberg.</p>
+    <p>I offer Master's thesis projects on very massive stars, gravitational-wave astronomy and black holes,
+      in two ways.</p>
     <ul>
       <li><strong>If you study in Heidelberg</strong>, get in touch with your interests and we will look at what
-        is possible, together with Prof. Mapelli.</li>
-      <li><strong>If you study elsewhere</strong>, you can still do your thesis with us, with the approval of
-        your local supervisor. You can work remotely, or come to Heidelberg using mobility funding such as an
+        is possible. In Heidelberg, theses are co-supervised together with Prof. Michela Mapelli.</li>
+      <li><strong>If you study elsewhere</strong>, you can still do your thesis with me, with the approval of
+        your local supervisor. It would be supervised by me and your local supervisor only, without Prof. Mapelli.
+        You can work remotely, or come to Heidelberg using mobility funding such as an
         <a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students">Erasmus Traineeship</a>
         or another grant.</li>
     </ul>

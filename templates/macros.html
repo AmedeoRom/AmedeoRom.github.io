@@ -1,7 +1,8 @@
 {% macro paper(p) -%}
-<li>
+<li{% if "Stellar Winds Atlas" in p.title %} class="has-logo"{% endif %}>
   <p class="title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
   <p class="meta">{{ p.authors | me }}<br>{% if p.venue %}{{ p.venue }}, {% endif %}{{ p.year }}</p>
+{% if "Stellar Winds Atlas" in p.title %}<img class="logo-br" src="images/atlas-logo.png" alt="Stellar Winds Atlas logo" width="44" height="44">{% endif %}
 </li>
 {%- endmacro %}
 
