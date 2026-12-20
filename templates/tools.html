@@ -24,6 +24,7 @@
     {% if s.caption %}<p class="meta">{{ s.caption|safe }}</p>{% endif %}
     <p>{{ s.text }}</p>
     {% if s.url %}<a href="{{ s.url }}">{{ s.title }} on GitHub</a>{% endif %}
+    {% if s.links %}<ul class="links">{% for l in s.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>{% endif %}
   </div>{% endfor %}
   </div>
 </div></div>

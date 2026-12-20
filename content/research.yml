@@ -14,24 +14,25 @@ diagram:
 current:
   - title: Gravitational-wave and multi-messenger astronomy
     text: >-
-      Black holes and neutron stars are our main messengers from the end points of massive
-      stars. I build theoretical models of how these compact objects form, from the
-      detailed structure of their progenitors to full population synthesis, and test them
-      against gravitational-wave catalogues and Milky Way samples. The questions I am
-      pursuing, often together with Master's students and international collaborators, are
-      how explodability criteria and core-collapse and pair-instability supernova
-      prescriptions shape the mass distributions and gaps of black holes and neutron stars
-      across metallicities, including electron-capture supernovae and their natal kicks;
-      how triple stellar evolution, anchored to the multiplicity fractions of massive stars
-      measured by BLOeM in the Magellanic Clouds, changes the predicted populations of
-      compact remnants and gravitational-wave sources; and how the intermediate stages of
-      binary evolution set the yield of merging double compact objects, in codes ranging
-      from rapid population synthesis to detailed stellar evolution. The aim is a
-      consistent, comparable picture of compact-object formation across codes and
-      observables.
-    links:
-      - label: Master's thesis projects on these topics
-        url: teaching.html#thesis
+      Every gravitational-wave detection is a message from the end of a massive star's
+      life, and reading it requires knowing how that star lived. My work follows these
+      stars from the inside out. I start from detailed models of their structure, ask which
+      of them explode and which collapse into black holes or neutron stars, and trace how
+      core-collapse and pair-instability physics shape the mass spectrum of the remnants
+      across metallicities, including electron-capture supernovae and their natal kicks.
+
+
+      The next step is to follow those remnants through their binary, and even triple,
+      lives. The multiplicity of massive stars measured by BLOeM in the Magellanic Clouds
+      anchors how I model them, and I follow the intermediate stages of binary evolution
+      that decide whether a system ever becomes a merging double compact object.
+
+
+      Along the way, I am updating and aligning the legacy population synthesis codes, so
+      that their assumptions, from stellar winds to supernovae, are consistent with
+      detailed stellar models and with each other. Only then can predictions for
+      gravitational-wave catalogues, and for the black holes and neutron stars of the Milky
+      Way, be compared on equal terms.
   - title: Stellar Winds Atlas
     text: >-
       Since January 2025, I have been leading a long-term research programme, the Stellar
@@ -174,7 +175,11 @@ software:
       I am the last PhD student of the late Krzysztof Belczynski, creator of StarTrack, and
       one of the main developers and users of this population synthesis code. I use it with
       updated wind prescriptions to study black holes and gravitational wave sources.
-    url: https://github.com/aleole/StarTrack
+    links:
+      - label: Belczynski et al. (2002), the original StarTrack paper
+        url: https://scixplorer.org/abs/2002ApJ...572..407B/abstract
+      - label: Belczynski et al. (2008), the main reference for the code
+        url: https://scixplorer.org/abs/2008ApJS..174..223B/abstract
   - title: StarEstate
     tagline: A galactic population synthesis code
     image: StarEstate.png

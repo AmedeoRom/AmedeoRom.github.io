@@ -28,7 +28,8 @@
         <p class="meta">{{ heading }}</p>
         <h2 id="topic-{{ n.i }}-title">{{ t.title }}</h2>
         {{ m.picture(t) }}
-        <p>{{ t.text }}</p>
+        {% for para in t.text.split("\n") if para.strip() %}<p>{{ para }}</p>
+        {% endfor %}
         <ul class="links">{% for l in t.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>
       </article>
       {% endfor %}{% endfor %}

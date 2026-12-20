@@ -22,6 +22,12 @@ outreach:
   text: Outreach author for an international Think Magazine run in partnership with several
     institutions and newspapers, such as the European Parliament Information Office in Milan.
 events:
+- title: Astronomy on Tap
+  subtitle: Heidelberg, Germany · 2026–2027
+  text: I am part of the organising committee that is bringing the Astronomy on Tap public
+    talks back to Heidelberg.
+  url: https://astronomyontap.org/
+  link_label: Astronomy on Tap
 - title: Girls' Day
   subtitle: Heidelberg, Germany · 2026
   text: Stellar evolution workshops.
