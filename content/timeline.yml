@@ -15,8 +15,8 @@
    text: "With an Erasmus Traineeship grant, developed a virtual toolbox for the interferometric analysis of ESO VLTI GRAVITY observations, in the group of Reinhard Genzel. Fun experience. Awesome place."}
 - {start: "03/2019", end: "09/2019", kind: research, title: Graduate Intern, place: "Royal Observatory of Belgium",
    text: "Worked on trajectory simulations of a CubeSat to study the atmosphere of Venus, and on the characterisation of MAJIS, a spectrometer of ESA's JUICE mission."}
-- {start: "01/2018", end: "06/2018", kind: research, title: Graduate Student, place: "Liège Space Center, Belgium",
-   text: "Thermal design of a student-led CubeSat mission to monitor solar activity."}
+# - {start: "01/2018", end: "06/2018", kind: research, title: Graduate Student, place: "Liège Space Center, Belgium",
+   # text: "Thermal design of a student-led CubeSat mission to monitor solar activity."}
 - {start: "10/2017", end: "10/2019", kind: education, title: "Master's in Space Sciences", place: "University of Liège, Belgium",
    text: "Master's degree in Space Sciences."}
 - {start: "09/2016", end: "12/2016", kind: research, title: Undergraduate Intern, place: "Regional Environmental Protection Agency, Aosta, Italy",
