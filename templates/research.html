@@ -36,6 +36,28 @@
       {% endfor %}{% endfor %}
     </div>
   </div>
+  {% set mp = research.map %}
+  {% set tix = namespace(d={}, i=0) %}
+  {% for t in research.current + research.previous %}{% set tix.i = tix.i + 1 %}{% set _ = tix.d.update({t.title: tix.i}) %}{% endfor %}
+  <section class="rmap" id="map" aria-labelledby="map-title">
+    <h2 id="map-title">{{ mp.title }}</h2>
+    <p>{{ mp.intro }}</p>
+    <div class="rmap-box" id="rmap-box" hidden>
+      <p class="rmap-hint">Swipe sideways to see the whole map.</p>
+      <div class="rmap-scroll" tabindex="0" role="region" aria-label="Research map, scrollable"><svg id="rmap-svg" class="rmap-svg" viewBox="0 0 840 450" role="group" aria-label="Map of research topics. The same links are listed below the map."></svg></div>
+      <div class="rmap-card" id="rmap-card" role="status" aria-live="polite" hidden>
+        <p class="rmap-ct" id="rmap-ct"></p><p class="rmap-cb" id="rmap-cb"></p><p class="rmap-cr" id="rmap-cr"></p>
+      </div>
+    </div>
+    <details class="rmap-list">
+      <summary>All links as a list</summary>
+      <ul>{% for e in mp.edges %}
+        <li><strong>{{ (mp.nodes | selectattr("id", "equalto", e.a) | first).t }} and {{ (mp.nodes | selectattr("id", "equalto", e.b) | first).t }}.</strong> {{ e.text }}{% for r in e.refs %} <a href="{{ r.url }}">{{ r.label }}</a>{% endfor %}</li>{% endfor %}
+      </ul>
+    </details>
+    <script type="application/json" id="rmap-data">{{ {"columns": mp.columns, "nodes": mp.nodes | map(attribute="id") | list, "n": mp.nodes | list, "e": mp.edges | list, "tix": tix.d} | tojson }}</script>
+  </section>
 </div></div>
 <script src="codex.js" defer></script>
+<script src="rmap.js" defer></script>
 {% endblock %}

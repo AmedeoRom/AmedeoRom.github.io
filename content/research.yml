@@ -52,6 +52,31 @@ current:
         url: https://arxiv.org/abs/2607.26147
       - label: Try the mass-loss comparator
         url: tools.html#comparator
+  - title: Grids of stellar models for population synthesis
+    text: >-
+      Population synthesis is only as reliable as the stellar models beneath it. I am
+      building families of grids of detailed stellar models, not a single new set: each
+      grid explores a different combination of physical assumptions, so that the same
+      population can be rerun to see which of those assumptions its predictions truly
+      depend on. Together they span 17 metallicities, from Z = 10⁻⁷ to Z = 0.03, and
+      initial masses from 8 to 1000 solar masses, with updated stellar interiors and wind
+      mass loss.
+
+
+      The grids are built for SEVN, which evolves stars by interpolating stellar tracks,
+      and are meant for isolated binaries as well as for dense star clusters, since SEVN
+      has now been coupled to the N-body code PETAR. In clusters, collisions and mergers
+      can build very massive, and even supermassive, stars, so models that reach 1000
+      solar masses are essential there.
+
+
+      They will serve gravitational-wave astronomy, the dormant black holes found by Gaia
+      and the formation of intermediate-mass black holes. This work is in preparation.
+    links:
+      - label: SEVN and PETAR coupled for the first time (2026)
+        url: https://arxiv.org/abs/2610.18601
+      - label: The SEVN code
+        url: https://gitlab.com/sevncodes/sevn
   - title: Gaia black holes
     text: >-
       Gaia has revealed a population of dormant black holes: black holes that emit no
@@ -205,3 +230,85 @@ software:
       world and so on), judge habitability from the presence of liquid water, and
       extrapolate their number across the whole Milky Way. It is still under development,
       but the first results are already here.
+# Map at the bottom of the Research page. A line means one topic feeds, constrains or tests
+# another. "col" 0-3 = column, "y" = vertical position, "s" = subtitle (use | for a second
+# line), "topic" = title of the research topic opened when the box is clicked.
+map:
+  title: How these topics connect
+  intro: >-
+    Each line means that one topic feeds, constrains or tests another. Hover over a line, or
+    tap it, to read why; click a box to open its topic above.
+  columns: [Stellar physics, Models, Population synthesis, Observables]
+  nodes:
+    - {id: A, col: 0, y: 110, t: Winds Atlas, s: Wind recipes, topic: Stellar Winds Atlas}
+    - {id: R, col: 0, y: 220, t: Rotating stars, s: Spin and mass loss, topic: Supermassive stars}
+    - {id: S, col: 0, y: 330, t: Supermassive stars, s: Any metallicity, topic: Supermassive stars}
+    - {id: T, col: 1, y: 110, t: Stellar model grids, s: 17 metallicities|8 to 1000 solar masses, topic: Grids of stellar models for population synthesis}
+    - {id: B, col: 1, y: 220, t: Black hole formation, s: Remnants and kicks, topic: New evolutionary models for black hole progenitors}
+    - {id: D, col: 1, y: 330, t: Binary evolution, s: Mass transfer, topic: "Stellar envelopes, gravitational wave sources and Thorne-Żytkow objects"}
+    - {id: P, col: 2, y: 150, t: Field binaries, s: "SEVN, StarTrack|StarEstate", topic: Gravitational-wave and multi-messenger astronomy}
+    - {id: C, col: 2, y: 290, t: Dense clusters, s: SEVN + PETAR, topic: Grids of stellar models for population synthesis}
+    - {id: I, col: 3, y: 110, t: IMBH formation, s: Seeds and mergers, topic: Grids of stellar models for population synthesis}
+    - {id: G, col: 3, y: 220, t: Gravitational waves, s: Merging binaries, topic: Gravitational-wave and multi-messenger astronomy}
+    - {id: K, col: 3, y: 330, t: Gaia black holes, s: Dormant black holes, topic: Gaia black holes}
+  edges:
+    - a: A
+      b: T
+      text: The Atlas maps how each wind recipe changes stellar fates. That knowledge shapes the mass loss used in the grids.
+    - a: A
+      b: B
+      text: Winds decide how much mass a star keeps, and so its core, its final mass and whether it collapses into a black hole.
+    - a: A
+      b: R
+      text: Winds regulate a star's surface rotation by carrying away angular momentum, while rotation in turn strengthens the winds.
+    - a: R
+      b: S
+      text: Near critical rotation, matter is lost mechanically from the surface. In supermassive stars this sets the mass left to collapse.
+    - a: R
+      b: B
+      text: Where radiative winds are too weak, as in stars with very few metals, mechanical mass loss from critical rotation sets the final mass.
+    - a: S
+      b: B
+      text: A relativistic-collapse prescription inside 1D evolution codes would be new. It goes beyond analytic polytrope studies, limited to Population III stars, and works at any metallicity.
+      refs:
+        - {label: "Kehrer & Fuller (2024), polytropic approach", url: "https://arxiv.org/abs/2406.13887"}
+    - a: S
+      b: I
+      text: Supermassive stars of any metallicity may collapse directly into very massive black holes, the seeds of the heaviest ones.
+    - a: T
+      b: P
+      text: Each grid is a complete set of tracks that SEVN interpolates. Swapping one grid for another tests which physical assumptions a population's predictions depend on.
+      refs:
+        - {label: "SEVN code", url: "https://gitlab.com/sevncodes/sevn"}
+    - a: T
+      b: C
+      text: SEVN is now integrated into the N-body code PETAR, bringing population synthesis to dense clusters. Tracks up to 1000 solar masses cover the very massive stars that mergers build.
+      refs:
+        - {label: "SEVN coupled to PETAR (2026)", url: "https://arxiv.org/abs/2610.18601"}
+    - a: T
+      b: B
+      text: The interior structure at the end of each track decides core collapse, explodability and black hole mass.
+    - a: T
+      b: I
+      text: Very massive stars in the grids, up to 1000 solar masses, can collapse into at least lite intermediate-mass black holes.
+    - a: B
+      b: P
+      text: Remnant masses and natal kicks are inputs of every population-synthesis run, in the field and in clusters.
+    - a: D
+      b: P
+      text: Mass transfer, common envelopes and triples are what population synthesis must encode, in the field and in clusters. Detailed models calibrate them.
+    - a: P
+      b: G
+      text: Synthetic populations of field binaries predict merger rates and mass distributions to compare with gravitational-wave catalogues.
+    - a: P
+      b: K
+      text: StarEstate populates the Milky Way with stars and binaries. Population synthesis then evolves them to predict the dormant black holes Gaia can detect.
+    - a: C
+      b: G
+      text: In dense clusters black holes pair up dynamically, a second route to merging binaries.
+    - a: C
+      b: K
+      text: Exchanges in clusters can leave a black hole with a stellar companion, a dynamical route to dormant black holes.
+    - a: C
+      b: I
+      text: Collisions and mergers build very massive stars in dense clusters, which can then collapse into intermediate-mass black holes.
