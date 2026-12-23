@@ -14,7 +14,7 @@
   {% endif %}{% endfor %}
   {% if groups.soon %}
   <h2 id="coming-soon" class="soon-h" style="margin-top:48px">Coming soon ({{ groups.soon | length }})</h2>
-  <p class="meta">Papers that are not public yet, not counted above. Each one moves to its section as soon as it appears online.</p>
+  <p class="meta">Papers that are not public yet, not counted above.</p>
   <ul class="rows soon-rows">{% for p in groups.soon %}{{ m.soon(p) }}{% endfor %}</ul>
   {% endif %}
 </div></div>
