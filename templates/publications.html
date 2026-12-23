@@ -4,13 +4,19 @@
 <div class="page"><div class="wrap narrow">
   <h1>Publications</h1>
   {{ m.counters([("First author", groups.first|length), ("Other main author", groups.second|length), ("Co-author", groups.other|length + groups.misc|length)],
-      "Papers listed on this page. The counters update automatically with the list.") }}
+      "Published papers listed on this page. The counters update automatically with the list. Papers that are not public yet are listed separately under Coming soon.",
+      ("Coming soon", groups.soon|length, "#coming-soon")) }}
   <p><a href="{{ site.links.ads_library }}">Published peer-reviewed papers</a>{% if site.links.ads_submitted %} · <a href="{{ site.links.ads_submitted }}">Submitted papers to peer review</a>{% endif %}</p>
   {% for key, label in [('first','First author'),('second','Second author'),('other','Co-author'),('misc','Miscellaneous co-authorships')] %}
   {% if groups[key] %}
   <h2 style="margin-top:48px">{{ label }} ({{ groups[key] | length }})</h2>
   <ul class="rows">{% for p in groups[key] %}{{ m.paper(p) }}{% endfor %}</ul>
   {% endif %}{% endfor %}
+  {% if groups.soon %}
+  <h2 id="coming-soon" class="soon-h" style="margin-top:48px">Coming soon ({{ groups.soon | length }})</h2>
+  <p class="meta">Papers that are not public yet, not counted above. Each one moves to its section as soon as it appears online.</p>
+  <ul class="rows soon-rows">{% for p in groups.soon %}{{ m.soon(p) }}{% endfor %}</ul>
+  {% endif %}
 </div></div>
 <script src="counters.js" defer></script>
 {% endblock %}

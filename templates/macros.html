@@ -6,6 +6,15 @@
 </li>
 {%- endmacro %}
 
+{% macro soon(p) -%}
+<li class="soon{% if p.logo %} has-logo{% endif %}">
+  <p class="title">{{ p.title }}</p>
+  <p class="meta">{{ p.authors | me }}{% if p.venue %}<br>{{ p.venue }}{% endif %}</p>
+  <p class="soon-status">{{ p.status }}</p>
+{% if p.logo %}<img class="logo-br" src="images/{{ p.logo }}" alt="Stellar Winds Atlas logo" width="44" height="44">{% endif %}
+</li>
+{%- endmacro %}
+
 {% macro update(u) -%}
 <li>
   <p class="meta"><time datetime="{{ u.date }}">{{ u.date | nice }}</time></p>
@@ -24,9 +33,9 @@
 {% endfor %}</ul>
 {%- endmacro %}
 
-{% macro counters(items, note) %}
+{% macro counters(items, note, extra=none) %}
 {% set most = items|map(attribute=1)|max %}
-<section class="counters c{{ items|length }}" aria-label="{{ note }}">
+<section class="counters c{{ items|length + (1 if extra else 0) }}" aria-label="{{ note }}">
   {% for label, n in items %}
   <div class="counter" role="group" aria-label="{{ n }} {{ label }}">
     <span class="n" data-n="{{ n }}" aria-hidden="true">{{ n }}</span>
@@ -34,6 +43,13 @@
     <span class="gauge" aria-hidden="true"><i style="--p:{{ (n * 100 / most)|round|int if most else 0 }}%"></i></span>
   </div>
   {% endfor %}
+  {% if extra %}
+  <a class="counter soon" href="{{ extra[2] }}" aria-label="{{ extra[1] }} {{ extra[0] }}, go to the list">
+    <span class="n" data-n="{{ extra[1] }}" aria-hidden="true">{{ extra[1] }}</span>
+    <span class="l" aria-hidden="true">{{ extra[0] }}</span>
+    <span class="pulse" aria-hidden="true"></span>
+  </a>
+  {% endif %}
 </section>
 <p class="meta counters-note">{{ note }}</p>
 {% endmacro %}

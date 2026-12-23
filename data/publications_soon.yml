@@ -1,0 +1,40 @@
+# "Coming soon" on the Publications page: papers that are not public yet. They are NOT counted in
+# First author / Second author / Co-author. The order here is the order on the page.
+# When a paper appears in ADS (an arXiv preprint counts), its entry disappears from this list by
+# itself and the paper shows up in its normal section. It is recognised by its title, or by any phrase
+# in "match" (use it if the title may change). Only titles and authors here, never results.
+# Fields: title, authors, status, optional venue, optional logo (file in static/images/), optional match.
+- title: 'Critically rotating stars: what do we know?'
+  authors: Romagnolo, A.
+  venue: Bulletin de la Société Royale des Sciences de Liège
+  status: Accepted for publication
+  match: [critically rotating stars]
+- title: 'Stellar Winds Atlas III: Milky Way black hole populations across different population synthesis codes'
+  authors: Romagnolo, A.; Gormaz-Matamala, A. C. et al.
+  status: In preparation
+  logo: atlas-logo.png
+  match: [stellar winds atlas iii]
+- title: The dominance of products of stellar mergers among core-helium-burning massive stars
+  authors: Menon, A.; Patrick, L. R.; Langer, N. et al.
+  status: Soon to be submitted to Nature Astronomy
+  match: [products of stellar mergers]
+- title: 'The structured uncertainty of massive stars: population-level differences in rapid population synthesis'
+  authors: Binu, L.; Broekgaarden, F. S.; Romagnolo, A.
+  status: Soon to be published
+  match: [structured uncertainty of massive stars]
+- title: 'Lite IMBH progenitors: stellar evolution models of up to 1,000 solar mass stars under wind-driven, LBV and pair-instability mass loss'
+  authors: Karthikeyan, K. J.; Romagnolo, A.; Broekgaarden, F. S.
+  status: Soon to be published
+  match: [lite imbh progenitors]
+- title: 'How to form a gravitational-wave source: quantifying intermediate evolutionary stages in binary population synthesis simulations'
+  authors: Lam, A.; Broekgaarden, F. S.; van Son, L. A. C. et al.
+  status: Soon to be published
+  match: [how to form a gravitational-wave source]
+- title: Cosmological simulation resolution drives binary black hole merger rates
+  authors: Levina, S.; Broekgaarden, F.; van Son, L. et al.
+  status: Soon to be published
+  match: [simulation resolution drives binary black hole]
+- title: Dormant black holes with pre-main sequence companions
+  authors: Hegeler, L.; de Sá, L. M.; Mapelli, M. et al.
+  status: Soon to be published
+  match: [dormant black holes with pre-main sequence companions]

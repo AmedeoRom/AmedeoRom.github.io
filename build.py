@@ -61,16 +61,29 @@ def is_abstract(bibcode):
     return bool(re.search(r"\.(conf|meet|prop)\.|^\d{4}(AAS|EGUGA|AGUFM|APS|DPS|AAS\.)", bibcode))
 
 
-def publications(manual, fetched, excluded, announce_since):
+def is_public(entry, ids, title):
+    """True when an ADS record is the "Coming soon" paper: same link or identifier, same or very similar
+    title, or one of the phrases listed under "match"."""
+    mine = norm(entry["title"])
+    theirs = norm(title)
+    return bool(keys(entry.get("url", "")) & ids
+                or difflib.SequenceMatcher(None, mine, theirs, autojunk=False).ratio() > 0.85
+                or any(norm(m) in theirs for m in entry.get("match", [])))
+
+
+def publications(manual, fetched, excluded, announce_since, soon=()):
     """Merge the curated list with the ADS records. Returns (groups, announcements)."""
     papers = [dict(p, _keys=keys(p["url"]), _title=norm(p["title"]), _order=i) for i, p in enumerate(manual)]
     news = []
+    soon = list(soon)
     for i, rec in enumerate(fetched):
         if rec["bibcode"] in excluded or is_abstract(rec["bibcode"]):
             continue
         ids = keys("/abs/" + rec["bibcode"], *rec.get("identifier", []),
                    *["https://doi.org/" + d for d in rec.get("doi", [])])
         title = re.sub(r"<[^>]+>", "", html.unescape(rec["title"]))
+        # A paper that is now public leaves "Coming soon" and appears in its normal section.
+        soon = [s for s in soon if not is_public(s, ids, title)]
         match = next((p for p in papers if p["_keys"] & ids), None) or next(
             (p for p in papers if difflib.SequenceMatcher(None, p["_title"], norm(title), autojunk=False).ratio() > 0.93
              and (re.findall(r"\d+|\b[IVX]+\b", p["title"]) == re.findall(r"\d+|\b[IVX]+\b", title))), None)
@@ -93,6 +106,7 @@ def publications(manual, fetched, excluded, announce_since):
     groups = {g: [] for g in ("first", "second", "other", "misc")}
     for p in sorted(papers, key=lambda p: (-p["year"], p["_order"])):
         groups[p["group"]].append(p)
+    groups["soon"] = soon  # not counted with the others; kept in the order of the file
     return groups, news
 
 
@@ -147,7 +161,8 @@ def build(out=ROOT / "dist"):
     site, research = load("content/site.yml"), load("content/research.yml")
     groups, news = publications(load("data/publications_manual.yml") or [],
                                 json.loads((ROOT / "data/publications_ads.json").read_text(encoding="utf-8")),
-                                set(load("data/publications_exclude.yml") or []), str(site["announce_papers_since"]))
+                                set(load("data/publications_exclude.yml") or []), str(site["announce_papers_since"]),
+                                load("data/publications_soon.yml") or [])
     updates = sorted(written_updates() + news, key=lambda u: u["date"], reverse=True)
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True, undefined=ChainableUndefined)
     env.filters["me"] = lambda a: Markup(re.sub(r"(Romagnolo, A\.)", r"<strong>\1</strong>", str(escape(a))))

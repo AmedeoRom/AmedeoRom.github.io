@@ -1,27 +1,5 @@
 # Curated list. New papers arrive by themselves from ADS; edit this file only to correct
 # something. An entry here always wins over ADS (except the journal, which ADS fills in).
 # group: first, second, other or misc
-- group: first
-  authors: Romagnolo, A.
-  title: 'Critically rotating stars: what do we know?'
-  venue: Bulletin de la Société Royale des Sciences de Liège (accepted for publication)
-  year: 2026
-  url: ''
-- group: other
-  authors: Lam, A.; Broekgaarden, F. S.; van Son, L. A. C. et al.
-  title: 'How to form a gravitational-wave source: quantifying intermediate evolutionary stages in binary population synthesis simulations'
-  venue: In preparation
-  year: 2026
-  url: ''
-- group: other
-  authors: Levina, S.; Broekgaarden, F.; van Son, L. et al.
-  title: Cosmological simulation resolution drives binary black hole merger rates
-  venue: In preparation
-  year: 2026
-  url: ''
-- group: other
-  authors: Hegeler, L.; de Sá, L. M.; Mapelli, M. et al.
-  title: Dormant black holes with pre-main sequence companions
-  venue: In preparation
-  year: 2026
-  url: ''
+# Papers that are not public yet go in publications_soon.yml instead.
+[]
