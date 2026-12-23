@@ -56,12 +56,17 @@ def short_authors(names):
     return "; ".join(shown)
 
 
+def is_abstract(bibcode):
+    """Conference abstracts (EAS, AAS, EGU, APS, AGU ...) and telescope proposals are not papers."""
+    return bool(re.search(r"\.(conf|meet|prop)\.|^\d{4}(AAS|EGUGA|AGUFM|APS|DPS|AAS\.)", bibcode))
+
+
 def publications(manual, fetched, excluded, announce_since):
     """Merge the curated list with the ADS records. Returns (groups, announcements)."""
     papers = [dict(p, _keys=keys(p["url"]), _title=norm(p["title"]), _order=i) for i, p in enumerate(manual)]
     news = []
     for i, rec in enumerate(fetched):
-        if rec["bibcode"] in excluded:
+        if rec["bibcode"] in excluded or is_abstract(rec["bibcode"]):
             continue
         ids = keys("/abs/" + rec["bibcode"], *rec.get("identifier", []),
                    *["https://doi.org/" + d for d in rec.get("doi", [])])
